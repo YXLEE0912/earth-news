@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "slot": "morning",
-  "updated_at_myt": "2026-12-21T07:17:00+08:00",
+  "updated_at_myt": "2026-12-26T10:40:07+08:00",
   "areas": {
     "MY": {
       "code": "MY",
       "label": {
         "en": "Malaysia",
-        "ms": "Malaysia",
-        "zh": "马来西亚"
+        "bm": "Malaysia",
+        "zh": "大马"
       },
       "lat": 3.139,
       "lng": 101.6869,
@@ -16,124 +16,205 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://news.google.com/search?q=Klang%20Valley%20transit%20upgrade&gl=MY&ceid=MY:en&hl=en-MY",
-          "source": "The Star",
-          "published_at": "2026-12-21T07:30:00+08:00",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/armed-forces-closely-monitoring-provocations-including-external-claims-on-sabah-says-chief/248510",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T02:17:00+00:00",
           "title": {
-            "en": "Malaysia unveils RM15 billion transit upgrade for Klang Valley",
-            "ms": "Malaysia umum penambahbaikan pengangkutan RM15 bilion untuk Lembah Klang",
-            "zh": "马来西亚公布150亿令吉巴生谷交通升级计划"
+            "en": "Armed Forces closely monitoring provocations, including external claims on Sabah, says chief",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Malaysia has announced a RM15 billion rail and bus upgrade to cut Klang Valley travel times by 2031. The plan covers new lines, extra rolling stock and smarter fare integration across the capital's busiest corridors.",
-            "ms": "Malaysia mengumumkan penambahbaikan rel dan bas RM15 bilion untuk memendekkan masa perjalanan Lembah Klang menjelang 2031. Rancangan itu merangkumi laluan baharu, gerabak tambahan dan integrasi tambang yang lebih bijak di koridor paling sibuk ibu kota.",
-            "zh": "马来西亚宣布150亿令吉轨道交通与公交升级计划，目标在2031年前缩短巴生谷通勤时间。计划涵盖新线路、增购列车以及在首都最繁忙走廊实现更智能的票务整合。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 2,
-          "category": "economy",
-          "url": "https://news.google.com/search?q=Malaysia%20exports%20electronics&gl=MY&ceid=MY:en&hl=en-MY",
-          "source": "The Star",
-          "published_at": "2026-12-21T06:45:00+08:00",
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/your-savings-are-safe-says-bank-negara-as-it-reaffirms-banking-system-on-sound-footing/248508",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T01:56:00+00:00",
           "title": {
-            "en": "Exports beat forecasts as electronics demand rebounds",
-            "ms": "Eksport atasi jangkaan apabila permintaan elektronik pulih",
-            "zh": "电子产品需求回暖，出口超市场预期"
+            "en": "Your savings are safe, says Bank Negara as it reaffirms banking system on sound footing",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "November exports rose 8.4% year on year, beating analyst estimates on stronger semiconductor shipments. Economists say the rebound signals stabilising global electronics demand heading into next year.",
-            "ms": "Eksport November meningkat 8.4% tahun ke tahun, mengatasi jangkaan penganalisis berikutan penghantaran semikonduktor yang lebih kukuh. Ekonomis berkata pulihan itu menandakan permintaan elektronik global yang semakin stabil menjelang tahun depan.",
-            "zh": "11月出口同比增长8.4%，受半导体出货回暖推动，超出分析师预期。经济学家称，这一反弹表明全球电子产品需求正在趋稳，并有望延续至明年。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 3,
-          "category": "safety",
-          "url": "https://news.google.com/search?q=Malaysia%20cybersecurity%20law&gl=MY&ceid=MY:en&hl=en-MY",
-          "source": "Malay Mail",
-          "published_at": "2026-12-21T05:20:00+08:00",
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T01:22:00+00:00",
           "title": {
-            "en": "New cybersecurity law takes effect next month",
-            "ms": "Akta siber baharu berkuat kuasa bulan depan",
-            "zh": "新网络安全法下月生效"
+            "en": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Companies in critical sectors must report breaches within 24 hours once the new act comes into force. Regulators say the shorter window will let them warn the public and coordinate responses far faster than today.",
-            "ms": "Syarikat dalam sektor kritikal mesti melaporkan pencerobohan data dalam tempoh 24 jam sebaik akta baharu berkuat kuasa. Pengawal selia kata tetingkap masa yang lebih singkat membolehkan mereka memberi amaran awam dan menyelaraskan tindak balas jauh lebih pantas.",
-            "zh": "新法生效后，关键行业企业须在24小时内报告网络安全事件。监管机构表示，更短的报告窗口能让他们更快向公众预警并协调应对。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-final-and-non-negotiable-says-minister-after-philippines-renews-claim/248504",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T01:18:00+00:00",
+          "title": {
+            "en": "Sabah’s place in Malaysia final and non-negotiable, says minister after Philippines renews claim",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/palace-complaint-prompts-jpj-crackdown-on-illegal-racing-outside-kota-lama-palace-in-kota-baru/248503",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T01:14:00+00:00",
+          "title": {
+            "en": "Palace complaint prompts JPJ crackdown on illegal racing outside Kota Lama Palace in Kota Baru",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/kelantan-petrol-stations-caught-selling-ron95-to-foreign-vehicles-in-23-cases-since-2025/248501",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T01:11:00+00:00",
+          "title": {
+            "en": "Kelantan petrol stations caught selling RON95 to foreign vehicles in 23 cases since 2025",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/metmalaysia-warns-of-thunderstorms-strong-winds-in-kelantan-pahang-johor-and-sarawak-this-morning/248495",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T00:52:00+00:00",
+          "title": {
+            "en": "MetMalaysia warns of thunderstorms, strong winds in Kelantan, Pahang, Johor and Sarawak this morning",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/will-our-children-be-proud-or-fearful-of-the-malaysia-they-will-inherit-tengku-zafrul-aziz/248490",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T00:24:00+00:00",
+          "title": {
+            "en": "Will our children be proud or fearful of the Malaysia they will inherit? — Tengku Zafrul Aziz",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/lrt-ampang-line-at-30-the-people-and-systems-keeping-it-running/247437",
+          "source": "malaymail.com",
+          "published_at": "2026-12-25T23:00:00+00:00",
+          "title": {
+            "en": "LRT Ampang Line at 30: The people and systems keeping it running",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
+          "source": "malaymail.com",
+          "published_at": "2026-12-25T23:00:00+00:00",
+          "title": {
+            "en": "Year One at six, bullying fears and SPM leaks shape Malaysia’s education story in 2026",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         }
-      ]
+      ],
+      "last_updated": "2026-12-26T10:40:07+08:00",
+      "fetch_failed": false
     },
     "SG": {
       "code": "SG",
       "label": {
         "en": "Singapore",
-        "ms": "Singapura",
+        "bm": "Singapura",
         "zh": "新加坡"
       },
       "lat": 1.3521,
       "lng": 103.8198,
-      "top_10": [
-        {
-          "rank": 1,
-          "category": "world",
-          "url": "https://news.google.com/search?q=Cross%20Island%20Line%20stations&gl=SG&ceid=SG:en&hl=en-SG",
-          "source": "CNA",
-          "published_at": "2026-12-21T07:10:00+08:00",
-          "title": {
-            "en": "First stations of Cross Island Line confirmed after years of study",
-            "ms": "Stesen pertama Cross Island Line disahkan selepas bertahun-tahun kajian",
-            "zh": "跨岛线首批车站历经多年研究后正式确定"
-          },
-          "summary": {
-            "en": "LTA confirmed the alignment for the 50km line that will link the east and west of Singapore. Construction of the first stations begins next year, with full service targeted for the mid-2030s.",
-            "ms": "LTA mengesahkan laluan 50km yang akan menghubungkan timur dan barat Singapura. Pembinaan stesen pertama bermula tahun depan, dengan perkhidmatan penuh disasarkan pada pertengahan 2030-an.",
-            "zh": "陆路交通管理局确认全长50公里的线路走向，将连接新加坡东西部。首批车站将于明年动工，全线目标在2030年代中期通车。"
-          }
-        },
-        {
-          "rank": 2,
-          "category": "economy",
-          "url": "https://news.google.com/search?q=Singapore%20GDP%20forecast&gl=SG&ceid=SG:en&hl=en-SG",
-          "source": "CNA",
-          "published_at": "2026-12-21T06:30:00+08:00",
-          "title": {
-            "en": "Singapore raises GDP growth forecast on manufacturing strength",
-            "ms": "Singapura naikkan unjuran pertumbuhan KDNK berikutan kekuatan perkilangan",
-            "zh": "制造业强劲，新加坡上调GDP增长预测"
-          },
-          "summary": {
-            "en": "MTI lifted its growth band after factory output and trade volumes outperformed expectations. Officials cautioned that external demand remains uneven despite the stronger headline numbers.",
-            "ms": "MTI menaikkan julat pertumbuhan selepas output kilang dan volum dagangan mengatasi jangkaan. Pegawai mengingatkan bahawa permintaan luar masih tidak sekata walaupun angka utama lebih kukuh.",
-            "zh": "由于工厂产出与贸易量表现超预期，贸工部上调了增长区间。官员提醒，尽管总体数据强劲，外部需求仍不均衡。"
-          }
-        },
-        {
-          "rank": 3,
-          "category": "tech",
-          "url": "https://news.google.com/search?q=Singapore%20AI%20education%20schools&gl=SG&ceid=SG:en&hl=en-SG",
-          "source": "CNA",
-          "published_at": "2026-12-21T05:55:00+08:00",
-          "title": {
-            "en": "Singapore launches national AI education programme for schools",
-            "ms": "Singapura lancar program pendidikan AI nasional untuk sekolah",
-            "zh": "新加坡推出全国学校人工智能教育计划"
-          },
-          "summary": {
-            "en": "Every secondary school student will receive AI literacy modules starting next academic year. Teachers will also get training so the programme covers both practical skills and responsible use.",
-            "ms": "Setiap pelajar sekolah menengah akan menerima modul celik AI bermula tahun akademik depan. Guru juga akan mendapat latihan supaya program itu merangkumi kemahiran praktikal dan penggunaan bertanggungjawab.",
-            "zh": "从下一学年起，所有中学生都将修读人工智能素养课程模块。教师也将接受培训，使课程兼顾实用技能与负责任使用。"
-          }
-        }
-      ]
+      "top_10": [],
+      "last_updated": "2026-12-26T10:40:07+08:00",
+      "fetch_failed": true
     },
     "JP": {
       "code": "JP",
       "label": {
         "en": "Japan",
-        "ms": "Jepun",
+        "bm": "Jepun",
         "zh": "日本"
       },
       "lat": 35.6762,
@@ -141,62 +222,193 @@
       "top_10": [
         {
           "rank": 1,
-          "category": "safety",
-          "url": "https://news.google.com/search?q=Tokyo%20earthquake%20drill&gl=JP&ceid=JP:en&hl=en-JP",
-          "source": "The Japan Times",
-          "published_at": "2026-12-21T08:00:00+09:00",
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T01:43:00+00:00",
           "title": {
-            "en": "Tokyo holds record-scale earthquake drill across 23 wards",
-            "ms": "Tokyo adakan simulasi gempa skala rekod merentas 23 wad",
-            "zh": "东京在23个区举行史上最大规模地震演习"
+            "en": "U.S. warship spotted off Cuba as fears of military strike mount",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Some 2 million residents joined Japan's largest disaster drill, testing evacuation routes and alerts. Authorities used the exercise to check how quickly new phone-based warnings reach elderly residents.",
-            "ms": "Kira-kira 2 juta penduduk menyertai simulasi bencana terbesar Jepun, menguji laluan evakuasi dan amaran. Pihak berkuasa menggunakan latihan itu untuk menguji seberapa pantas amaran baharu berasaskan telefon sampai kepada warga emas.",
-            "zh": "约200万居民参加日本规模最大的防灾演习，测试疏散路线与预警系统。当局借演习检验新的手机预警能多快触达老年居民。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 2,
-          "category": "economy",
-          "url": "https://news.google.com/search?q=yen%20intervention&gl=JP&ceid=JP:en&hl=en-JP",
-          "source": "Nikkei",
-          "published_at": "2026-12-21T07:20:00+09:00",
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T01:36:00+00:00",
           "title": {
-            "en": "Yen hovers near 160 as officials ramp up currency warnings",
-            "ms": "Yen sekitar 160 apabila pegawai pertingkat amaran mata wang",
-            "zh": "日元徘徊在160附近，官员密集发声警告"
+            "en": "The quest to achieve affordability in an age of shocks is a treacherous one",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Finance ministry officials issued their strongest language yet against speculative yen selling. Traders are watching for actual intervention after officials said they were ready to act without ruling anything out.",
-            "ms": "Pegawai kementerian kewangan mengeluarkan kenyataan paling tegas terhadap penjualan spekulatif yen. Pedagang memantau kemungkinan intervensi sebenar selepas pegawai kata mereka bersedia bertindak tanpa menolak sebarang pilihan.",
-            "zh": "财务省官员就投机性抛售日元发出迄今最强硬措辞。官员表示不排除任何选项、随时准备行动，交易员正密切关注实际干预的可能。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 3,
-          "category": "tech",
-          "url": "https://news.google.com/search?q=Japan%20robot%20caregivers&gl=JP&ceid=JP:en&hl=en-JP",
-          "source": "Nikkei Asia",
-          "published_at": "2026-12-21T06:40:00+09:00",
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/26/world/africa-rising-myth/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T01:35:00+00:00",
           "title": {
-            "en": "Robot caregivers expand to 1,000 elderly homes nationwide",
-            "ms": "Robot penjaga meluas ke 1,000 rumah warga emas di seluruh negara",
-            "zh": "护理机器人推广至全国1000家养老机构"
+            "en": "The sweeping optimism of ‘Africa rising’ is dangerous",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Government subsidies are speeding up adoption of lifting and monitoring robots in care facilities. Operators report fewer staff injuries and more time for direct patient contact since the rollout began.",
-            "ms": "Subsidi kerajaan mempercepat penggunaan robot pengangkat dan pemantauan di pusat penjagaan. Pengendali melaporkan kecederaan pekerja berkurangan dan lebih banyak masa untuk rawatan langsung sejak pelaksanaan bermula.",
-            "zh": "政府补贴正加速养老机构采用搬运与监护机器人。运营方表示，自推广以来员工受伤减少，与老人直接相处的时间更多。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T00:34:00+00:00",
+          "title": {
+            "en": "States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T00:31:00+00:00",
+          "title": {
+            "en": "Finland reports new suspected Russian plane violation after protest over downed missile",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T00:28:00+00:00",
+          "title": {
+            "en": "Russian missiles target Kyiv after Christmas truce ends",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-25T23:40:00+00:00",
+          "title": {
+            "en": "Takaichi instructs government to shift to postquantum cryptography",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-25T23:39:00+00:00",
+          "title": {
+            "en": "Japan agrees to 57% spending hike for hosting U.S. troops",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-possible-removal-education-minister/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-25T23:38:00+00:00",
+          "title": {
+            "en": "Takaichi hints at possible removal of embattled education minister",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/society/experts-number-foreign-residents/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-25T23:38:00+00:00",
+          "title": {
+            "en": "Experts avoid opinion on controlling number of foreign residents",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         }
-      ]
+      ],
+      "last_updated": "2026-12-26T10:40:07+08:00",
+      "fetch_failed": false
     },
     "GB": {
       "code": "GB",
       "label": {
         "en": "United Kingdom",
-        "ms": "United Kingdom",
+        "bm": "United Kingdom",
         "zh": "英国"
       },
       "lat": 51.5072,
@@ -205,61 +417,192 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://news.google.com/search?q=UK%20science%20cooperation%20Europe&gl=GB&ceid=GB:en&hl=en-GB",
-          "source": "BBC News",
-          "published_at": "2026-12-21T07:05:00+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-26T00:07:34+00:00",
           "title": {
-            "en": "Government signs new science cooperation pact with European partners",
-            "ms": "Kerajaan tandatangan pakatan kerjasama sains baharu dengan rakan Eropah",
-            "zh": "政府与欧洲伙伴签署新的科研合作协议"
+            "en": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "The accord reopens EU research programmes to British universities for the first time since Brexit. Vice-chancellors welcomed the deal, saying joint grants had been the biggest gap in UK science funding.",
-            "ms": "Perjanjian itu membuka semula program penyelidikan EU kepada universiti British buat kali pertama sejak Brexit. Naib-canselor menyambut baik perjanjian itu, kata geran bersama merupakan jurang terbesar dalam pembiayaan sains UK.",
-            "zh": "该协议使英国大学自脱欧以来首次重新加入欧盟研究计划。大学校长对此表示欢迎，称联合资助曾是英国科研经费的最大缺口。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 2,
-          "category": "economy",
-          "url": "https://news.google.com/search?q=UK%20inflation%20falls&gl=GB&ceid=GB:en&hl=en-GB",
-          "source": "Reuters",
-          "published_at": "2026-12-21T06:30:00+00:00",
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-26T00:00:55+00:00",
           "title": {
-            "en": "UK inflation falls below target for the first time in three years",
-            "ms": "Inflasi UK jatuh di bawah sasaran buat kali pertama dalam tiga tahun",
-            "zh": "英国通胀三年来首次跌破目标"
+            "en": "The ice swimmer who lost her tolerance to cold... and then found it again",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "CPI dropped to 1.9%, raising expectations that the Bank of England will cut rates early next year. Markets immediately priced in faster easing, and mortgage lenders began trimming fixed rates within hours.",
-            "ms": "CPI jatuh kepada 1.9%, menambah jangkaan Bank of England akan potong kadar suku awal tahun depan. Pasaran terus menjangkakan pelonggaran lebih pantas, dan pemberi pinjaman gadai janji mula mengurangkan kadar tetap dalam tempoh beberapa jam.",
-            "zh": "CPI降至1.9%，市场预期英格兰银行明年初开始降息。市场随即计入更快的宽松节奏，房贷机构数小时内便开始下调固定利率。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 3,
-          "category": "tech",
-          "url": "https://news.google.com/search?q=UK%20online%20safety%20rules&gl=GB&ceid=GB:en&hl=en-GB",
-          "source": "BBC News",
-          "published_at": "2026-12-21T05:50:00+00:00",
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-26T00:00:32+00:00",
           "title": {
-            "en": "Online safety rules now apply to all major UK platforms",
-            "ms": "Peraturan keselamatan dalam talian kini terpakai pada semua platform utama UK",
-            "zh": "网络安全新规现已适用于英国所有主要平台"
+            "en": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Ofcom can now fine firms up to £18 million for failing to protect younger users. Platforms must complete risk assessments within three months or face enforcement action from the regulator.",
-            "ms": "Ofcom kini boleh denda firma sehingga £18 juta kerana gagal melindungi pengguna muda. Platform mesti siapkan penilaian risiko dalam tempoh tiga bulan atau hadapi tindakan penguatkuasaan pengawal selia.",
-            "zh": "Ofcom现可对未能保护未成年用户的公司处以最高1800万英镑罚款。平台须在三个月内完成风险评估，否则将面临监管执法。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T23:50:51+00:00",
+          "title": {
+            "en": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T19:24:16+00:00",
+          "title": {
+            "en": "UK sees one of its mildest Christmas Days on record",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T18:38:38+00:00",
+          "title": {
+            "en": "Strictly Come Dancing crowns its Christmas champions",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T15:33:54+00:00",
+          "title": {
+            "en": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T15:19:36+00:00",
+          "title": {
+            "en": "Wham's Last Christmas makes history as the 75th Christmas number one",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T15:10:04+00:00",
+          "title": {
+            "en": "Watch: The King's Christmas message in full",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-25T14:18:05+00:00",
+          "title": {
+            "en": "Camilla misses traditional service at Sandringham due to flu",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         }
-      ]
+      ],
+      "last_updated": "2026-12-26T10:40:07+08:00",
+      "fetch_failed": false
     },
     "US": {
       "code": "US",
       "label": {
         "en": "United States",
-        "ms": "Amerika Syarikat",
+        "bm": "Amerika Syarikat",
         "zh": "美国"
       },
       "lat": 38.9072,
@@ -268,118 +611,380 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://news.google.com/search?q=Supreme%20Court%20location%20data%20ruling&gl=US&ceid=US:en&hl=en-US",
-          "source": "AP News",
-          "published_at": "2026-12-21T07:00:00-05:00",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "source": "npr.org",
+          "published_at": "2026-12-25T22:23:20+00:00",
           "title": {
-            "en": "Supreme Court limits government access to location data",
-            "ms": "Mahkamah Agung hadkan akses kerajaan kepada data lokasi",
-            "zh": "最高法院限制政府调取位置数据"
+            "en": "Faith leaders warn AI personhood would harm society",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Justices ruled 7-2 that historical cell-site data requires a warrant in most cases. Privacy groups called it the most significant digital rights decision in a decade.",
-            "ms": "Hakim memutuskan 7-2 bahawa data tapak selular sejarah memerlukan waran dalam kebanyakan kes. Kumpulan privasi menyifatkan ia keputusan hak digital paling signifikan dalam sedekad.",
-            "zh": "最高法院以7比2裁定调取历史基站数据通常需要搜查令。隐私组织称这是十年来最重要的数字权利判决。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 2,
-          "category": "tech",
-          "url": "https://news.google.com/search?q=US%20chip%20export%20rules&gl=US&ceid=US:en&hl=en-US",
-          "source": "Reuters",
-          "published_at": "2026-12-21T06:15:00-05:00",
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+          "source": "npr.org",
+          "published_at": "2026-12-25T18:50:32+00:00",
           "title": {
-            "en": "US eases some chip export rules for allied manufacturers",
-            "ms": "AS longgarkan sebahagian peraturan eksport cip untuk pengilang sekutu",
-            "zh": "美国放宽部分对盟国芯片出口规则"
+            "en": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "New guidance allows advanced packaging work in allied countries under stricter reporting. Export-control experts say the carve-out balances security concerns with keeping allied supply chains competitive.",
-            "ms": "Panduan baharu membenarkan kerja pembungkusan termaju di negara sekutu dengan pelaporan lebih ketat. Pakar kawalan eksport kata pengecualian itu mengimbangi kebimbangan keselamatan dengan rantaian bekalan sekutu yang berdaya saing.",
-            "zh": "新指引允许盟国企业在更严格申报要求下开展先进封装业务。出口管制专家称，这一豁免在安全顾虑与盟国供应链竞争力之间取得平衡。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 3,
-          "category": "economy",
-          "url": "https://news.google.com/search?q=Federal%20Reserve%20rates%20outlook&gl=US&ceid=US:en&hl=en-US",
-          "source": "AP News",
-          "published_at": "2026-12-21T05:40:00-05:00",
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+          "source": "npr.org",
+          "published_at": "2026-12-25T17:33:44+00:00",
           "title": {
-            "en": "Fed signals steady rates as inflation cools gradually",
-            "ms": "Fed isyaratkan kadar stabil apabila inflasi sejuk beransur",
-            "zh": "美联储暗示维持利率，通胀逐步降温"
+            "en": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Policymakers held rates unchanged and flagged patience through the first half of next year. The statement removed language about possible further hikes, which investors read as a pivot toward eventual cuts.",
-            "ms": "Pembuat dasar kekalkan kadar suku faedah dan isyarkan kesabaran sehingga separuh pertama tahun depan. Kenyataan itu membuang bahasa tentang kenaikan lanjut, yang dibaca pelabur sebagai isyarat peralihan kepada potongan kadar pada akhirnya.",
-            "zh": "政策制定者维持利率不变，并暗示上半年将保持耐心。声明删除了可能进一步加息的措辞，投资者将其解读为最终转向降息的信号。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "source": "npr.org",
+          "published_at": "2026-12-25T12:21:37+00:00",
+          "title": {
+            "en": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+          "source": "npr.org",
+          "published_at": "2026-12-25T12:00:00+00:00",
+          "title": {
+            "en": "How AI companies can avoid paying their fair share",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "source": "npr.org",
+          "published_at": "2026-12-25T10:56:42+00:00",
+          "title": {
+            "en": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+          "source": "npr.org",
+          "published_at": "2026-12-25T10:00:00+00:00",
+          "title": {
+            "en": "How 'love thy neighbor' became a political rallying cry",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+          "source": "npr.org",
+          "published_at": "2026-12-25T09:47:36+00:00",
+          "title": {
+            "en": "Morning news brief",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+          "source": "npr.org",
+          "published_at": "2026-12-25T09:47:07+00:00",
+          "title": {
+            "en": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+          "source": "npr.org",
+          "published_at": "2026-12-25T09:46:32+00:00",
+          "title": {
+            "en": "Woman recalls how she became an organ donor for a child",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         }
-      ]
+      ],
+      "last_updated": "2026-12-26T10:40:07+08:00",
+      "fetch_failed": false
     },
     "AU": {
       "code": "AU",
       "label": {
         "en": "Australia",
-        "ms": "Australia",
-        "zh": "澳大利亚"
+        "bm": "Australia",
+        "zh": "澳洲"
       },
       "lat": -33.8688,
       "lng": 151.2093,
       "top_10": [
         {
           "rank": 1,
-          "category": "safety",
-          "url": "https://news.google.com/search?q=bushfire%20season%20outlook%20Australia&gl=AU&ceid=AU:en&hl=en-AU",
-          "source": "ABC News",
-          "published_at": "2026-12-21T08:15:00+11:00",
+          "category": "world",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+          "source": "theguardian.com",
+          "published_at": "2026-12-26T02:27:38+00:00",
           "title": {
-            "en": "Early rains soften bushfire season outlook for eastern states",
-            "ms": "Hujan awal lembutkan unjuran musim kebakaran hutan negeri timur",
-            "zh": "降雨提前，东部各州山火季风险下降"
+            "en": "Australia v New Zealand: third men’s cricket Test, day one – live",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "Fire authorities downgraded warnings after well-above-average December rainfall. Rural Fire Service crews are still urging homeowners to prepare properties, since the season peaks in January and February.",
-            "ms": "Pihak bomba menurunkan amaran selepas hujan Disember jauh melebihi purata. Pasukan Perkhidmatan Kebakaran Luar Bandar tetap menasihati pemilik rumah bersiap sedia kerana musim puncak pada Januari dan Februari.",
-            "zh": "12月降雨量远超平均水平，消防部门下调了火险预警。乡村消防局仍敦促业主做好财产防备，因为火险高峰在1月和2月。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 2,
-          "category": "economy",
-          "url": "https://news.google.com/search?q=RBA%20cash%20rate%20decision&gl=AU&ceid=AU:en&hl=en-AU",
-          "source": "Australian Financial Review",
-          "published_at": "2026-12-21T07:30:00+11:00",
+          "category": "world",
+          "url": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T02:23:38+00:00",
           "title": {
-            "en": "RBA holds cash rate, signals cuts depend on wages data",
-            "ms": "RBA kekalkan kadar tunai, kata potongan bergantung data upah",
-            "zh": "澳储行维持现金利率，降息与否取决于工资数据"
+            "en": "Firefighters praised for saving town on Christmas Day",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "The board kept the rate at 3.6% and said the path down depends on services inflation. Most economists now expect the first cut around the middle of next year if wage growth keeps cooling.",
-            "ms": "Lembaga kekalkan kadar 3.6% dan kata laluan potongan kadar bergantung pada inflasi perkhidmatan. Kebanyakan ekonomis kini jangka potongan pertama sekitar pertengahan tahun depan jika pertumbuhan upah terus sejuk.",
-            "zh": "委员会维持3.6%利率不变，称降息路径取决于服务业通胀。多数经济学家目前预计，若工资增长继续降温，首次降息将在明年年中前后。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         },
         {
           "rank": 3,
-          "category": "tech",
-          "url": "https://news.google.com/search?q=battery%20storage%20NSW%20renewable&gl=AU&ceid=AU:en&hl=en-AU",
-          "source": "ABC News",
-          "published_at": "2026-12-21T06:50:00+11:00",
+          "category": "world",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+          "source": "theguardian.com",
+          "published_at": "2026-12-26T02:14:08+00:00",
           "title": {
-            "en": "Giant battery hub approved for New South Wales renewable zone",
-            "ms": "Hab bateri gergasi diluluskan untuk zon boleh baharu New South Wales",
-            "zh": "新南威尔士州可再生能源区获批巨型储能枢纽"
+            "en": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+            "ms": "",
+            "zh": ""
           },
           "summary": {
-            "en": "The 1.2GW storage project will back up the state's wind and solar build-out. Planners approved it after grid studies showed the zone needs storage to prevent evening supply shortfalls.",
-            "ms": "Projek storan 1.2GW akan menyokong pembinaan angin dan solar negeri itu. Perancang meluluskannya selepas kajian grid menunjukkan zon itu memerlukan storan untuk elak kekurangan bekalan waktu petang.",
-            "zh": "这座1.2吉瓦储能项目将为该州风电与光伏建设提供支撑。电网研究显示该区域需要储能以避免傍晚供电缺口，规划部门据此批准项目。"
-          }
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.abc.net.au/news/2026-12-26/what-audio-porn-is-offering-women/107404916",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T02:00:00+00:00",
+          "title": {
+            "en": "Desire, connection, safety — what audio porn is offering women",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+          "source": "theguardian.com",
+          "published_at": "2026-12-26T01:58:23+00:00",
+          "title": {
+            "en": "‘You don’t even dream about that’: LeBron and Bronny James become first father and son to face off in NBA",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T01:55:02+00:00",
+          "title": {
+            "en": "LeBron James faces son on Christmas Day in NBA first",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo",
+          "source": "theguardian.com",
+          "published_at": "2026-12-26T01:43:49+00:00",
+          "title": {
+            "en": "Kinshasa floods kill at least 115 as clogged rivers in DR Congo burst their banks",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T01:08:26+00:00",
+          "title": {
+            "en": "39yo allegedly struck police officer with car in Alice Springs",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T00:58:12+00:00",
+          "title": {
+            "en": "Live: Sydney Hobart begins as supermaxis battle out of the harbour",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
+          "category": "world",
+          "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T00:49:11+00:00",
+          "title": {
+            "en": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
         }
-      ]
+      ],
+      "last_updated": "2026-12-26T10:40:07+08:00",
+      "fetch_failed": false
     }
   }
 }
