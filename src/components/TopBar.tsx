@@ -7,6 +7,7 @@ interface Props {
   onLangChange: (lang: Lang) => void;
   onHome: () => void;
   liveStatus?: "refreshing" | "ok" | "partial" | "error";
+  onRefresh?: () => void;
 }
 
 function formatMyt(iso: string): string {
@@ -22,7 +23,7 @@ function formatMyt(iso: string): string {
   });
 }
 
-export default function TopBar({ data, lang, onLangChange, onHome, liveStatus }: Props) {
+export default function TopBar({ data, lang, onLangChange, onHome, liveStatus, onRefresh }: Props) {
   const t = UI[lang];
 
   const langs: { key: Lang; label: string }[] = [
@@ -47,7 +48,11 @@ export default function TopBar({ data, lang, onLangChange, onHome, liveStatus }:
               {t.appTitle}
             </span>
             {data && (
-              <span className="flex items-center gap-1.5 text-[11px] leading-tight text-slate-400">
+              <button
+                onClick={onRefresh}
+                className="flex items-center gap-1.5 text-left text-[11px] leading-tight text-slate-400 hover:text-slate-200"
+                title={lang === "zh" ? "点击立即刷新新闻" : lang === "ms" ? "Klik untuk segar semula sekarang" : "Click to refresh news now"}
+              >
                 <span
                   className={`live-dot inline-block h-1.5 w-1.5 rounded-full ${
                     liveStatus === "refreshing"
@@ -64,7 +69,8 @@ export default function TopBar({ data, lang, onLangChange, onHome, liveStatus }:
                     · {LIVE_STATUS[liveStatus][lang]}
                   </span>
                 )}
-              </span>
+                <span aria-hidden className="ml-0.5">⟳</span>
+              </button>
             )}
           </span>
         </button>

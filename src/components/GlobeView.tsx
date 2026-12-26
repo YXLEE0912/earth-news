@@ -50,7 +50,7 @@ function pinColor(activeRegion: RegionCode | null) {
 function pinTooltip(lang: Lang) {
   return (p: object) => {
     const d = p as PinPoint;
-    const name = d.label[lang] ?? d.label.en;
+    const name = d.label[lang] || d.label.en;
     const unit = lang === "zh" ? "条新闻" : d.count === 1 ? "story" : "stories";
     return `<div style="padding:8px 12px;border-radius:10px;background:rgba(8,12,24,.85);border:1px solid rgba(255,255,255,.15);color:#e2e8f0;font:500 13px ui-sans-serif,system-ui;backdrop-filter:blur(4px);white-space:nowrap">${name} · ${d.count} ${unit}</div>`;
   };

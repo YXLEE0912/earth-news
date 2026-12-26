@@ -30,10 +30,20 @@ export default function App() {
   useEffect(load, [load]);
 
   // Live updates: refresh RSS for all regions on load and every 15 minutes.
-  useEffect(
-    () => startLiveUpdates(() => dataRef.current, setData, setLiveStatus),
-    []
-  );
+  // The badge in TopBar is clickable to force a manual refresh.
+  const refreshRef = useRef<(() => Promise<void>) | null>(null);
+  useEffect(() => {
+    const { stop, refreshNow } = startLiveUpdates(
+      () => dataRef.current,
+      setData,
+      setLiveStatus
+    );
+    refreshRef.current = refreshNow;
+    return stop;
+  }, []);
+  const handleManualRefresh = useCallback(() => {
+    refreshRef.current?.();
+  }, []);
 
   const t = UI[lang];
 
@@ -54,6 +64,7 @@ export default function App() {
         onLangChange={setLang}
         onHome={() => setActiveRegion(null)}
         liveStatus={liveStatus}
+        onRefresh={handleManualRefresh}
       />
 
       {data && (

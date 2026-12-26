@@ -49,7 +49,7 @@ export default function NewsDrawer({ data, lang, region, onClose }: Props) {
 
   if (!region || !area) return null;
 
-  const name = area.label[lang] ?? area.label.en;
+  const name = area.label[lang] || area.label.en;
 
   const cachedNote = area.fetch_failed
     ? lang === "zh"
@@ -162,7 +162,7 @@ function NewsCard({ story, lang }: { story: Story; lang: Lang }) {
           )}
         </div>
         <h3 className="mt-2 text-sm font-semibold leading-snug text-slate-100">
-          {story.title[lang] ?? story.title.en}
+          {story.title[lang] || story.title.en}
         </h3>
         {placeholder ? (
           <p className="mt-1.5 text-xs italic leading-relaxed text-slate-500">
@@ -170,7 +170,7 @@ function NewsCard({ story, lang }: { story: Story; lang: Lang }) {
           </p>
         ) : (
           <p className="mt-1.5 text-xs leading-relaxed text-slate-400">
-            {story.summary[lang] ?? story.summary.en}
+            {story.summary[lang] || story.summary.en}
           </p>
         )}
         <div className="mt-2.5 flex items-center justify-between text-[11px] text-slate-500">

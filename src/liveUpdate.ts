@@ -69,6 +69,16 @@ function titleKey(t: string): string {
   return normTitle(t).slice(0, 60);
 }
 
+/** Human-readable publisher name from a feed URL, e.g. japantimes.co.jp. */
+function feedPublisher(feedUrl: string): string {
+  try {
+    const host = new URL(feedUrl).hostname.replace(/^www\d*\./, "");
+    return host;
+  } catch {
+    return "Live RSS";
+  }
+}
+
 function decodeEntities(text: string): string {
   const el = document.createElement("textarea");
   el.innerHTML = text;
@@ -145,10 +155,15 @@ export async function refreshAllRegions(data: LatestData): Promise<FetchResult> 
     if (!area) continue;
 
     let items: RawItem[] = [];
+    let sourceHost = "Live RSS";
     for (const feed of FEEDS[code]) {
       const json = await fetchWithProxies(feed);
       items = parseFeedJson(json);
-      if (items.length > 0) break;
+      if (items.length > 0) {
+        // Attribute stories to the real publisher, not a generic label.
+        sourceHost = feedPublisher(feed);
+        break;
+      }
     }
 
     if (items.length === 0) {
@@ -192,7 +207,7 @@ export async function refreshAllRegions(data: LatestData): Promise<FetchResult> 
         rank: 0,
         category: guessCategory(title),
         url,
-        source: "Live RSS",
+        source: sourceHost,
         published_at: it.pubDate ? new Date(it.pubDate).toISOString() : new Date().toISOString(),
         needs_translation: true,
         title: { en: title, ms: "", zh: "" },
@@ -231,17 +246,20 @@ export function computeSlot(d: Date): "morning" | "evening" | "night" {
 
 export type LiveStatus = "refreshing" | "ok" | "partial" | "error";
 
-/** Kick off periodic refresh; returns a cleanup function. */
+/** Kick off periodic refresh; returns a cleanup function plus a manual
+    trigger so the UI can offer a "refresh now" action. */
 export function startLiveUpdates(
   getData: () => LatestData | null,
   onDataChanged: (d: LatestData) => void,
   onStatus: (status: LiveStatus) => void
-): () => void {
+): { stop: () => void; refreshNow: () => Promise<void> } {
   let timer: number | undefined;
+  let running = false;
 
   const run = async () => {
     const data = getData();
-    if (!data) return;
+    if (!data || running) return;
+    running = true;
     onStatus("refreshing");
     try {
       const res = await refreshAllRegions(data);
@@ -252,14 +270,19 @@ export function startLiveUpdates(
       else onStatus("partial");
     } catch {
       onStatus("error");
+    } finally {
+      running = false;
     }
   };
 
   const firstRun = window.setTimeout(run, 2500);
   timer = window.setInterval(run, REFRESH_MS);
 
-  return () => {
-    window.clearTimeout(firstRun);
-    if (timer) window.clearInterval(timer);
+  return {
+    stop: () => {
+      window.clearTimeout(firstRun);
+      if (timer) window.clearInterval(timer);
+    },
+    refreshNow: run,
   };
 }
