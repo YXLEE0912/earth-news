@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
-  "slot": "night",
-  "updated_at_myt": "2026-12-26T23:58:59+08:00",
+  "date": "2026-12-27",
+  "slot": "morning",
+  "updated_at_myt": "2026-12-27T09:09:01+08:00",
   "areas": {
     "MY": {
       "code": "MY",
@@ -15,6 +15,150 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/king-queen-send-condolences-to-family-of-soldier-found-dead-in-sungai-sedili/248589",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T00:57:00+00:00",
+          "title": {
+            "en": "King, Queen send condolences to family of soldier found dead in Sungai Sedili",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/danger-level-rain-warning-for-kuantan-severe-alert-for-dungun-kemaman-and-pekan/248587",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T00:54:00+00:00",
+          "title": {
+            "en": "Danger-level rain warning for Kuantan, severe alert for Dungun, Kemaman and Pekan",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/toddler-dies-after-being-found-unconscious-in-drain-near-bagan-serai-home/248586",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T00:51:00+00:00",
+          "title": {
+            "en": "Toddler dies after being found unconscious in drain near Bagan Serai home",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/three-friends-trapped-by-strong-currents-while-fishing-at-taiping-waterfall-rescued/248585",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T00:49:00+00:00",
+          "title": {
+            "en": "Three friends trapped by strong currents while fishing at Taiping waterfall rescued",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/kuala-krai-floods-bedridden-victim-two-families-among-nine-moved-to-safety/248584",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T00:46:00+00:00",
+          "title": {
+            "en": "Kuala Krai floods: Bedridden victim, two families among nine moved to safety",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/eight-very-high-risk-penang-hill-slopes-still-await-repairs-pending-funding-says-state-exco/248118",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T23:00:00+00:00",
+          "title": {
+            "en": "Eight very high-risk Penang Hill slopes still await repairs pending funding, says state exco",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/penangs-two-city-councils-keep-watch-on-41-slopes-during-monsoon-season/248120",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T23:00:00+00:00",
+          "title": {
+            "en": "Penang’s two city councils keep watch on 41 slopes during monsoon season",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/penang-island-city-council-plans-to-use-ai-for-early-warnings-of-landslides-sinkholes/248119",
+          "source": "malaymail.com",
+          "published_at": "2026-12-26T23:00:00+00:00",
+          "title": {
+            "en": "Penang Island City Council plans to use AI for early warnings of landslides, sinkholes",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/26/pkrs-hassan-karim-appeals-to-zahid-as-an-old-friend-abide-by-kings-decree-retract-bn-resignations/248583",
           "source": "malaymail.com",
@@ -32,7 +176,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 10,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/26/police-seek-publics-help-to-locate-man-reported-missing-in-sungai-bakap/248577",
           "source": "malaymail.com",
@@ -48,153 +192,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 3,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/heeding-agongs-decree-arthur-kurup-says-ready-to-continue-serving-in-cabinet/248575",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T10:51:00+00:00",
-          "title": {
-            "en": "Heeding Agong’s decree, Arthur Kurup says ready to continue serving in Cabinet",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/kuala-krai-villages-begin-flooding-residents-warned-to-stay-alert/248573",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T10:26:00+00:00",
-          "title": {
-            "en": "Kuala Krai villages begin flooding, residents warned to stay alert",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/kuantan-flood-evacuee-numbers-more-than-triple-to-142/248572",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T10:26:00+00:00",
-          "title": {
-            "en": "Kuantan flood evacuee numbers more than triple to 142",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/kota-kinabalu-air-very-unhealthy-as-landfill-fire-burns-into-11th-day/248569",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T09:24:00+00:00",
-          "title": {
-            "en": "Kota Kinabalu air ‘very unhealthy’ as landfill fire burns into 11th day",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim/248567",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T09:08:00+00:00",
-          "title": {
-            "en": "Sabah’s place in Malaysia not up for question, Hajiji says after Manila revives claim",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/selangor-sultan-to-decide-on-new-menteri-besar-after-returning-from-leave-public-urged-not-to-speculate/248566",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T09:03:00+00:00",
-          "title": {
-            "en": "Selangor Sultan to decide on new menteri besar after returning from leave, public urged not to speculate",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/missing-man-in-his-60s-found-dead-in-klang-lake-two-days-after-he-was-last-seen/248564",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T08:48:00+00:00",
-          "title": {
-            "en": "Missing man in his 60s found dead in Klang lake two days after he was last seen",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/shipwreck-or-smugglers-terengganu-police-probe-mystery-cannabis-packages-on-beaches/248563",
-          "source": "malaymail.com",
-          "published_at": "2026-12-26T08:33:00+00:00",
-          "title": {
-            "en": "Shipwreck or smugglers? Terengganu police probe mystery ‘cannabis’ packages on beaches",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-26T23:58:59+08:00",
+      "last_updated": "2026-12-27T09:09:01+08:00",
       "fetch_failed": false
     },
     "SG": {
@@ -207,7 +207,7 @@
       "lat": 1.3521,
       "lng": 103.8198,
       "top_10": [],
-      "last_updated": "2026-12-26T23:58:59+08:00",
+      "last_updated": "2026-12-27T09:09:01+08:00",
       "fetch_failed": true
     },
     "JP": {
@@ -223,6 +223,168 @@
         {
           "rank": 1,
           "category": "world",
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/year-in-populism/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-27T01:00:00+00:00",
+          "title": {
+            "en": "From Hungary to Brazil: A closer look at the year in populism",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/community/2026/12/27/zakuro-shiba-inu-adoption/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-27T00:42:00+00:00",
+          "title": {
+            "en": "This Shiba inu is playful and affectionate, and a bit unusual",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/manchester-city-newcastle-win/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-27T00:31:00+00:00",
+          "title": {
+            "en": "Manchester City overcomes another error by Gianluigi Donnarumma to beat Newcastle",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/tokyo-dining-wrap-up-2026/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T23:30:00+00:00",
+          "title": {
+            "en": "2026 was marked by new adventures for Tokyo’s top chefs",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sparkling-wine-new-year-party/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T23:15:00+00:00",
+          "title": {
+            "en": "What sparkling wines to buy for the year-end party",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T23:12:00+00:00",
+          "title": {
+            "en": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T23:03:00+00:00",
+          "title": {
+            "en": "Wave of U.S. military aircraft positioning near Cuba",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sweet-potatoes-apple-kinton-recipe/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T23:00:00+00:00",
+          "title": {
+            "en": "Strike gold with Japanese sweet potatoes this New Year’s",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-26T21:35:00+00:00",
+          "title": {
+            "en": "Brighton routs struggling Fulham to move into second place in Premier League",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
+          "category": "world",
           "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
           "source": "japantimes.co.jp",
           "published_at": "2026-12-26T06:18:00+00:00",
@@ -237,171 +399,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 2,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T04:49:00+00:00",
-          "title": {
-            "en": "Japan to require developers to protect rare species",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 3,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T04:43:00+00:00",
-          "title": {
-            "en": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T03:57:00+00:00",
-          "title": {
-            "en": "North Korea’s Kim opens ski resort as daughter hits slopes",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T01:43:00+00:00",
-          "title": {
-            "en": "U.S. warship spotted off Cuba as fears of military strike mount",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T01:36:00+00:00",
-          "title": {
-            "en": "The quest to achieve affordability in an age of shocks is a treacherous one",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/commentary/2026/12/26/world/africa-rising-myth/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T01:35:00+00:00",
-          "title": {
-            "en": "The sweeping optimism of ‘Africa rising’ is dangerous",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T00:34:00+00:00",
-          "title": {
-            "en": "States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T00:31:00+00:00",
-          "title": {
-            "en": "Finland reports new suspected Russian plane violation after protest over downed missile",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-26T00:28:00+00:00",
-          "title": {
-            "en": "Russian missiles target Kyiv after Christmas truce ends",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-26T23:58:59+08:00",
+      "last_updated": "2026-12-27T09:09:01+08:00",
       "fetch_failed": false
     },
     "GB": {
@@ -417,11 +417,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T14:29:33+00:00",
+          "published_at": "2026-12-27T00:30:37+00:00",
           "title": {
-            "en": "Heavy rain and strong winds to disrupt Boxing Day plans",
+            "en": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
             "ms": "",
             "zh": ""
           },
@@ -435,11 +435,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cjn5vnnpre0do?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T14:02:08+00:00",
+          "published_at": "2026-12-26T21:51:30+00:00",
           "title": {
-            "en": "Watch: Thousands gather on beaches for festive swims",
+            "en": "How the 'Hanging Judge' helped a pub become an Instagram hit",
             "ms": "",
             "zh": ""
           },
@@ -453,11 +453,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T13:45:48+00:00",
+          "published_at": "2026-12-26T20:38:06+00:00",
           "title": {
-            "en": "Boxing Day sales off to steady start, early data suggests",
+            "en": "Heavy rain and strong winds sweep in on Boxing Day",
             "ms": "",
             "zh": ""
           },
@@ -471,11 +471,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6kggn45e27xo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T13:35:20+00:00",
+          "published_at": "2026-12-26T18:27:51+00:00",
           "title": {
-            "en": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "en": "Noisy seals spark coastal search",
             "ms": "",
             "zh": ""
           },
@@ -489,11 +489,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479",
-          "source": "news.sky.com",
-          "published_at": "2026-12-26T12:30:00+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-26T18:08:04+00:00",
           "title": {
-            "en": "Two men die in house fire on Christmas Day",
+            "en": "Boxing Day sales footfall down 11% year on year",
             "ms": "",
             "zh": ""
           },
@@ -507,11 +507,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436",
-          "source": "news.sky.com",
-          "published_at": "2026-12-26T11:50:00+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-26T18:02:47+00:00",
           "title": {
-            "en": "Double killer Simon Levy a suspect in nine other incidents on public transport, police say",
+            "en": "The year a Green surge changed London's politics",
             "ms": "",
             "zh": ""
           },
@@ -525,11 +525,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/ck200ej69p6lo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T11:07:30+00:00",
+          "published_at": "2026-12-26T16:57:16+00:00",
           "title": {
-            "en": "Man dies following Christmas Day crash",
+            "en": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
             "ms": "",
             "zh": ""
           },
@@ -543,11 +543,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c3wy02zej9ero?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T10:34:13+00:00",
+          "published_at": "2026-12-26T16:45:35+00:00",
           "title": {
-            "en": "More than 12,000 assaults on school staff in five years",
+            "en": "Watch: Are Boxing Day sales as popular as they used to be?",
             "ms": "",
             "zh": ""
           },
@@ -561,11 +561,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-26T09:50:53+00:00",
+          "published_at": "2026-12-26T16:34:51+00:00",
           "title": {
-            "en": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+            "en": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
             "ms": "",
             "zh": ""
           },
@@ -579,11 +579,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-26T09:29:57+00:00",
+          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539",
+          "source": "news.sky.com",
+          "published_at": "2026-12-26T16:07:00+00:00",
           "title": {
-            "en": "Dad and son rescued from beach mud on Christmas Day",
+            "en": "Flood warnings and heavy rain follow mild Christmas Day temperatures",
             "ms": "",
             "zh": ""
           },
@@ -595,7 +595,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-26T23:58:59+08:00",
+      "last_updated": "2026-12-27T09:09:01+08:00",
       "fetch_failed": false
     },
     "US": {
@@ -611,11 +611,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
           "source": "npr.org",
-          "published_at": "2026-12-26T15:10:21+00:00",
+          "published_at": "2026-12-26T23:30:51+00:00",
           "title": {
-            "en": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+            "en": "Nor'easter could disrupt travel as millions head home after Christmas",
             "ms": "",
             "zh": ""
           },
@@ -628,6 +628,42 @@
         },
         {
           "rank": 2,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+          "source": "npr.org",
+          "published_at": "2026-12-26T17:13:16+00:00",
+          "title": {
+            "en": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+          "source": "npr.org",
+          "published_at": "2026-12-26T15:10:21+00:00",
+          "title": {
+            "en": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
           "category": "world",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
           "source": "npr.org",
@@ -645,7 +681,7 @@
           "needs_translation": true
         },
         {
-          "rank": 3,
+          "rank": 5,
           "category": "world",
           "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
           "source": "npr.org",
@@ -663,25 +699,7 @@
           "needs_translation": true
         },
         {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-          "source": "npr.org",
-          "published_at": "2026-12-26T10:00:00+00:00",
-          "title": {
-            "en": "How one family went from auto shop owners to environmental campaigners",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
+          "rank": 6,
           "category": "world",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
           "source": "npr.org",
@@ -699,7 +717,25 @@
           "needs_translation": true
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+          "source": "npr.org",
+          "published_at": "2026-12-26T10:00:00+00:00",
+          "title": {
+            "en": "How one family went from auto shop owners to environmental campaigners",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
           "category": "world",
           "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
           "source": "npr.org",
@@ -717,7 +753,7 @@
           "needs_translation": true
         },
         {
-          "rank": 7,
+          "rank": 9,
           "category": "world",
           "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
           "source": "npr.org",
@@ -735,7 +771,7 @@
           "needs_translation": true
         },
         {
-          "rank": 8,
+          "rank": 10,
           "category": "world",
           "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
           "source": "npr.org",
@@ -751,45 +787,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-          "source": "npr.org",
-          "published_at": "2026-12-25T17:33:44+00:00",
-          "title": {
-            "en": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-          "source": "npr.org",
-          "published_at": "2026-12-25T12:21:37+00:00",
-          "title": {
-            "en": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-26T23:58:59+08:00",
+      "last_updated": "2026-12-27T09:09:01+08:00",
       "fetch_failed": false
     },
     "AU": {
@@ -805,11 +805,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-          "source": "theguardian.com",
-          "published_at": "2026-12-26T15:42:33+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
+          "source": "abc.net.au",
+          "published_at": "2026-12-27T01:00:35+00:00",
           "title": {
-            "en": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+            "en": "What Darwin's deeply rooted love for its banyan trees can teach us about survival",
             "ms": "",
             "zh": ""
           },
@@ -823,11 +823,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
           "source": "theguardian.com",
-          "published_at": "2026-12-26T15:41:25+00:00",
+          "published_at": "2026-12-27T00:50:12+00:00",
           "title": {
-            "en": "South Africa v England: second men’s cricket Test, day one – live reaction",
+            "en": "Australia v New Zealand: third men’s Test, day two – live",
             "ms": "",
             "zh": ""
           },
@@ -841,11 +841,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
-          "source": "theguardian.com",
-          "published_at": "2026-12-26T15:00:25+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+          "source": "abc.net.au",
+          "published_at": "2026-12-27T00:38:00+00:00",
           "title": {
-            "en": "Massive missions and family play-alongs: 15 great games to binge on into next year",
+            "en": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
             "ms": "",
             "zh": ""
           },
@@ -859,11 +859,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-          "source": "theguardian.com",
-          "published_at": "2026-12-26T15:00:24+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+          "source": "abc.net.au",
+          "published_at": "2026-12-27T00:07:02+00:00",
           "title": {
-            "en": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+            "en": "US military repositions key aircraft near Cuba",
             "ms": "",
             "zh": ""
           },
@@ -877,11 +877,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/washington-dc-rats-blue-collar-cats",
-          "source": "theguardian.com",
-          "published_at": "2026-12-26T15:00:24+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+          "source": "abc.net.au",
+          "published_at": "2026-12-27T00:00:27+00:00",
           "title": {
-            "en": "These feral cats fight DC’s rats: a non-profit initiative spreads love and reduces vermin",
+            "en": "Helicopter flights in 47C heat no stress for these new rangers",
             "ms": "",
             "zh": ""
           },
@@ -895,11 +895,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "source": "theguardian.com",
-          "published_at": "2026-12-26T14:39:23+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T23:48:17+00:00",
           "title": {
-            "en": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+            "en": "Cobb & Co restorer finds connection, mateship and something to do in retirement",
             "ms": "",
             "zh": ""
           },
@@ -913,11 +913,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
           "source": "theguardian.com",
-          "published_at": "2026-12-26T14:00:23+00:00",
+          "published_at": "2026-12-26T23:44:34+00:00",
           "title": {
-            "en": "The best Australian sporting moments – in pictures",
+            "en": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
             "ms": "",
             "zh": ""
           },
@@ -931,11 +931,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-          "source": "theguardian.com",
-          "published_at": "2026-12-26T13:45:26+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936",
+          "source": "abc.net.au",
+          "published_at": "2026-12-26T23:35:09+00:00",
           "title": {
-            "en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+            "en": "The niche publications taking back control of video game journalism",
             "ms": "",
             "zh": ""
           },
@@ -949,11 +949,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
           "source": "theguardian.com",
-          "published_at": "2026-12-26T13:00:24+00:00",
+          "published_at": "2026-12-26T23:24:00+00:00",
           "title": {
-            "en": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
+            "en": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
             "ms": "",
             "zh": ""
           },
@@ -967,11 +967,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
           "source": "theguardian.com",
-          "published_at": "2026-12-26T13:00:23+00:00",
+          "published_at": "2026-12-26T23:20:56+00:00",
           "title": {
-            "en": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+            "en": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
             "ms": "",
             "zh": ""
           },
@@ -983,7 +983,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-26T23:58:59+08:00",
+      "last_updated": "2026-12-27T09:09:01+08:00",
       "fetch_failed": false
     }
   }
