@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "slot": "night",
-  "updated_at_myt": "2026-12-28T00:46:04+08:00",
+  "slot": "morning",
+  "updated_at_myt": "2026-12-28T09:53:42+08:00",
   "areas": {
     "MY": {
       "code": "MY",
@@ -15,6 +15,168 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/mitra-to-pay-early-education-subsidy-straight-to-b40-indian-parents-from-2027-not-kindergartens/248697",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T01:37:00+00:00",
+          "title": {
+            "en": "Mitra to pay early education subsidy straight to B40 Indian parents from 2027, not kindergartens",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/driver-stops-cargo-train-after-locomotive-catches-fire-in-perak-five-ets-services-delayed/248686",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T00:54:00+00:00",
+          "title": {
+            "en": "Driver stops cargo train after locomotive catches fire in Perak, five ETS services delayed",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/fadillah-sarawak-cabinet-reshuffle-a-strategic-move-to-ensure-continuity-speed-up-development/248685",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T00:52:00+00:00",
+          "title": {
+            "en": "Fadillah: Sarawak Cabinet reshuffle a strategic move to ensure continuity, speed up development",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/body-of-20-year-old-man-found-on-tumpat-riverbank-no-foul-play-so-far-say-police/248684",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T00:48:00+00:00",
+          "title": {
+            "en": "Body of 20-year-old man found on Tumpat riverbank, no foul play so far, say police",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/going-to-cherating-by-ecrl-station-shut-by-floods-but-passengers-can-switch-stops-or-get-full-refund/248682",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T00:45:00+00:00",
+          "title": {
+            "en": "Going to Cherating by ECRL? Station shut by floods, but passengers can switch stops or get full refund",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-needs-a-team-that-can-govern-not-those-who-just-keep-playing-politics-says-sabah-ph-chief/248681",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T00:42:00+00:00",
+          "title": {
+            "en": "Anwar needs a team that can govern, ‘not those who just keep playing politics’, says Sabah PH chief",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/pm-anwar-vows-to-keep-channelling-national-revenue-to-the-people-fix-long-neglected-schools-and-clinics/248680",
+          "source": "malaymail.com",
+          "published_at": "2026-12-28T00:40:00+00:00",
+          "title": {
+            "en": "PM Anwar vows to keep channelling national revenue to the people, fix long-neglected schools and clinics",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/malaysia-is-lowering-its-adoption-age-limit-from-21-to-18-what-prospective-parents-need-to-know/247468",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T23:00:00+00:00",
+          "title": {
+            "en": "Malaysia is lowering its adoption age limit from 21 to 18: What prospective parents need to know",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/ticking-time-bomb-dense-development-unstable-slopes-threaten-residents-in-penang-klang-valley-and-beyond-warns-geologist/248634",
+          "source": "malaymail.com",
+          "published_at": "2026-12-27T23:00:00+00:00",
+          "title": {
+            "en": "Ticking time bomb: Dense development, unstable slopes threaten residents in Penang, Klang Valley and beyond, warns geologist",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/27/sri-muda-tragedy-in-2021-a-stark-lesson-in-flood-risk-management-expert-says-after-court-ruling/248632",
           "source": "malaymail.com",
@@ -30,171 +192,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 2,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/remember-the-four-malaysians-rescued-by-china-coast-guard-their-yacht-allegedly-carried-230kg-of-cocaine/248679",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T12:18:00+00:00",
-          "title": {
-            "en": "Remember the four Malaysians rescued by China Coast Guard? Their yacht allegedly carried 230kg of cocaine",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 3,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/kayu-madang-landfill-fire-drags-into-day-12-as-kota-kinabalu-launches-24-hour-crisis-hotline/248678",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T12:03:00+00:00",
-          "title": {
-            "en": "Kayu Madang landfill fire drags into day 12 as Kota Kinabalu launches 24-hour crisis hotline",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/bridge-climbing-fans-traffic-chaos-force-police-to-halt-indonesian-bands-kl-concert/248676",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T11:37:00+00:00",
-          "title": {
-            "en": "Bridge-climbing fans, traffic chaos force police to halt Indonesian band’s KL concert",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/king-appoints-pm-advises-agc-lays-down-the-law-amid-political-turmoil/248674",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T11:26:00+00:00",
-          "title": {
-            "en": "King appoints, PM advises: AGC lays down the law amid political turmoil",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/more-flee-rising-floodwaters-in-terengganu-and-pahang-as-perak-faces-fresh-flooding/248672",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T11:01:00+00:00",
-          "title": {
-            "en": "More flee rising floodwaters in Terengganu and Pahang as Perak faces fresh flooding",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/pedestrian-49-killed-in-suspected-hit-and-run-in-klang-police-seek-witnesses/248669",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T10:39:00+00:00",
-          "title": {
-            "en": "Pedestrian, 49, killed in suspected hit-and-run in Klang, police seek witnesses",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/sarawaks-henry-harry-jinep-quits-pdp-deputy-president-post-on-day-of-cabinet-reshuffle/248667",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T10:27:00+00:00",
-          "title": {
-            "en": "Sarawak’s Henry Harry Jinep quits PDP deputy president post on day of Cabinet reshuffle",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/flood-threat-hangs-over-pahangs-jerantut-maran-and-bera-as-heavy-rain-warning-stretches-to-tuesday/248666",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T10:18:00+00:00",
-          "title": {
-            "en": "Flood threat hangs over Pahang’s Jerantut, Maran and Bera as heavy rain warning stretches to Tuesday",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/terengganus-mystery-beach-cannabis-haul-grows-to-rm89m-with-112kg-recovered-across-five-districts/248664",
-          "source": "malaymail.com",
-          "published_at": "2026-12-27T10:00:00+00:00",
-          "title": {
-            "en": "Terengganu’s mystery beach cannabis haul grows to RM8.9m, with 112kg recovered across five districts",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-28T00:46:04+08:00",
+      "last_updated": "2026-12-28T09:53:42+08:00",
       "fetch_failed": false
     },
     "SG": {
@@ -207,7 +207,7 @@
       "lat": 1.3521,
       "lng": 103.8198,
       "top_10": [],
-      "last_updated": "2026-12-28T00:46:04+08:00",
+      "last_updated": "2026-12-28T09:53:42+08:00",
       "fetch_failed": true
     },
     "JP": {
@@ -223,11 +223,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/chiefs-defense-shut-down-49ers/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T12:38:00+00:00",
+          "published_at": "2026-12-28T01:27:00+00:00",
           "title": {
-            "en": "Houthi attack kills two and injures dozens in Riyadh",
+            "en": "Chiefs shut down 49ers to move closer to clinching playoff berth",
             "ms": "",
             "zh": ""
           },
@@ -241,11 +241,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T11:26:00+00:00",
+          "published_at": "2026-12-28T00:59:00+00:00",
           "title": {
-            "en": "Israel launches strikes on eastern Lebanon after killing Hezbollah commander",
+            "en": "Death row inmate executed over 2016 Sagamihara care center mass stabbing",
             "ms": "",
             "zh": ""
           },
@@ -259,11 +259,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/cutting-pms-diet-attendance/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T11:08:00+00:00",
+          "published_at": "2026-12-28T00:58:00+00:00",
           "title": {
-            "en": "LDP seeks to cut prime minister’s attendance in parliament",
+            "en": "Trump cites Cuban drones and missiles as threat in comments to Fox News",
             "ms": "",
             "zh": ""
           },
@@ -277,11 +277,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/commentary/2026/12/27/japan/japan-language-educators-immigration/",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tiger-woods-tgl-return/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T08:32:00+00:00",
+          "published_at": "2026-12-28T00:43:00+00:00",
           "title": {
-            "en": "Japan’s language schools: Educators or immigration enforcers?",
+            "en": "Tiger Woods makes shaky return for Jupiter Links Golf Club in TGL season opener",
             "ms": "",
             "zh": ""
           },
@@ -295,11 +295,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/community/2026/12/27/how-tos/japan-holidays-visiting-jikka/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T08:30:00+00:00",
+          "published_at": "2026-12-28T00:38:00+00:00",
           "title": {
-            "en": "Visiting the jikka : Making the most of New Year’s holidays at your in-laws’",
+            "en": "Embattled education minister Yoshihiro Seki submits resignation",
             "ms": "",
             "zh": ""
           },
@@ -313,11 +313,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/science-health/japan-organ-donations-record-high/",
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T08:02:00+00:00",
+          "published_at": "2026-12-28T00:25:00+00:00",
           "title": {
-            "en": "Organ donations from brain-dead donors hit record high in Japan",
+            "en": "Will AI vindicate Karl Marx?",
             "ms": "",
             "zh": ""
           },
@@ -331,11 +331,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/society/japan-household-spending-prices/",
+          "url": "https://www.japantimes.co.jp/sports/2026/12/28/soccer/manchester-united-marcus-rashford-win/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T08:00:00+00:00",
+          "published_at": "2026-12-28T00:17:00+00:00",
           "title": {
-            "en": "As prices rise, Japanese households rethink how they spend",
+            "en": "Mauricio Pochettino thinks Marcus Rashford can help Manchester United avoid relegation",
             "ms": "",
             "zh": ""
           },
@@ -349,11 +349,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/dutertes-marcos-face-reckonings/",
+          "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T06:26:00+00:00",
+          "published_at": "2026-12-28T00:01:00+00:00",
           "title": {
-            "en": "The Dutertes face a reckoning. Will the Marcos clan be next?",
+            "en": "Trump says he won’t sign chip export control bill, but will allow it to become law",
             "ms": "",
             "zh": ""
           },
@@ -367,11 +367,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+          "url": "https://www.japantimes.co.jp/culture/2026/12/28/tv-streaming/extraordinary-attorney-minami/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T05:10:00+00:00",
+          "published_at": "2026-12-27T23:15:00+00:00",
           "title": {
-            "en": "Japan automakers to roll out AI-powered driving systems",
+            "en": "‘Extraordinary Attorney Minami’ is a remake done right",
             "ms": "",
             "zh": ""
           },
@@ -385,11 +385,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-ai-use-suicide-prevention/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/japan-sanae-takaichi-scandal/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-27T05:09:00+00:00",
+          "published_at": "2026-12-27T22:50:00+00:00",
           "title": {
-            "en": "Japan to examine AI use in suicide prevention",
+            "en": "Teflon Takaichi: Why controversy hasn’t hurt the Japanese PM",
             "ms": "",
             "zh": ""
           },
@@ -401,7 +401,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-28T00:46:04+08:00",
+      "last_updated": "2026-12-28T09:53:42+08:00",
       "fetch_failed": false
     },
     "GB": {
@@ -417,11 +417,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T16:41:18+00:00",
+          "published_at": "2026-12-28T00:53:17+00:00",
           "title": {
-            "en": "Two police motorcyclists seriously injured in M40 crash",
+            "en": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
             "ms": "",
             "zh": ""
           },
@@ -435,11 +435,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T15:14:10+00:00",
+          "published_at": "2026-12-27T23:45:03+00:00",
           "title": {
-            "en": "Man charged with murder of teen stabbed in Eltham",
+            "en": "Greaves makes history with win to reach last 16",
             "ms": "",
             "zh": ""
           },
@@ -453,11 +453,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T14:50:27+00:00",
+          "published_at": "2026-12-27T21:11:37+00:00",
           "title": {
-            "en": "Man in his 30s dies after Christmas Eve house fire",
+            "en": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
             "ms": "",
             "zh": ""
           },
@@ -471,11 +471,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857",
-          "source": "news.sky.com",
-          "published_at": "2026-12-27T14:47:00+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-27T19:55:12+00:00",
           "title": {
-            "en": "Two police officers seriously injured in double motorcycle crash",
+            "en": "Two police motorcyclists seriously injured in M40 crash",
             "ms": "",
             "zh": ""
           },
@@ -489,11 +489,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846",
-          "source": "news.sky.com",
-          "published_at": "2026-12-27T14:20:00+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-27T19:27:49+00:00",
           "title": {
-            "en": "Vodafone hit by cyber attack",
+            "en": "Tributes to men killed in Christmas Day house fire",
             "ms": "",
             "zh": ""
           },
@@ -507,27 +507,9 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-27T14:17:59+00:00",
-          "title": {
-            "en": "Police seek man as murder inquiry launched",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
           "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T14:00:47+00:00",
+          "published_at": "2026-12-27T19:16:26+00:00",
           "title": {
             "en": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
             "ms": "",
@@ -541,13 +523,31 @@
           "needs_translation": true
         },
         {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-27T18:52:15+00:00",
+          "title": {
+            "en": "Man in his 30s dies after Christmas Eve house fire",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
           "rank": 8,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c693387q2124o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T11:19:02+00:00",
+          "published_at": "2026-12-27T18:22:24+00:00",
           "title": {
-            "en": "Tribute to man killed when car hit pedestrians",
+            "en": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
             "ms": "",
             "zh": ""
           },
@@ -561,11 +561,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T10:29:17+00:00",
+          "published_at": "2026-12-27T18:01:34+00:00",
           "title": {
-            "en": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+            "en": "Rare The Hobbit book found in charity shop sells for £5,200",
             "ms": "",
             "zh": ""
           },
@@ -579,11 +579,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-27T09:59:54+00:00",
+          "published_at": "2026-12-27T17:57:39+00:00",
           "title": {
-            "en": "Rare The Hobbit book found in charity shop sells for £5,200",
+            "en": "Man arrested in Christmas Day murder investigation",
             "ms": "",
             "zh": ""
           },
@@ -595,7 +595,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-28T00:46:04+08:00",
+      "last_updated": "2026-12-28T09:53:42+08:00",
       "fetch_failed": false
     },
     "US": {
@@ -610,6 +610,42 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "source": "npr.org",
+          "published_at": "2026-12-27T21:12:10+00:00",
+          "title": {
+            "en": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "source": "npr.org",
+          "published_at": "2026-12-27T19:07:38+00:00",
+          "title": {
+            "en": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
           "category": "world",
           "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
           "source": "npr.org",
@@ -627,7 +663,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 4,
           "category": "world",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
           "source": "npr.org",
@@ -645,7 +681,7 @@
           "needs_translation": true
         },
         {
-          "rank": 3,
+          "rank": 5,
           "category": "world",
           "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
           "source": "npr.org",
@@ -663,7 +699,7 @@
           "needs_translation": true
         },
         {
-          "rank": 4,
+          "rank": 6,
           "category": "world",
           "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
           "source": "npr.org",
@@ -681,7 +717,7 @@
           "needs_translation": true
         },
         {
-          "rank": 5,
+          "rank": 7,
           "category": "world",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
           "source": "npr.org",
@@ -699,7 +735,7 @@
           "needs_translation": true
         },
         {
-          "rank": 6,
+          "rank": 8,
           "category": "world",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
           "source": "npr.org",
@@ -717,7 +753,7 @@
           "needs_translation": true
         },
         {
-          "rank": 7,
+          "rank": 9,
           "category": "world",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
           "source": "npr.org",
@@ -735,7 +771,7 @@
           "needs_translation": true
         },
         {
-          "rank": 8,
+          "rank": 10,
           "category": "world",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
           "source": "npr.org",
@@ -751,45 +787,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-          "source": "npr.org",
-          "published_at": "2026-12-26T17:13:16+00:00",
-          "title": {
-            "en": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-          "source": "npr.org",
-          "published_at": "2026-12-26T15:10:21+00:00",
-          "title": {
-            "en": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-28T00:46:04+08:00",
+      "last_updated": "2026-12-28T09:53:42+08:00",
       "fetch_failed": false
     },
     "AU": {
@@ -805,11 +805,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T16:41:15+00:00",
+          "published_at": "2026-12-28T01:36:21+00:00",
           "title": {
-            "en": "Manchester United v Nottingham Forest: Premier League – live",
+            "en": "Australia v New Zealand: third men’s Test, day three – live",
             "ms": "",
             "zh": ""
           },
@@ -823,11 +823,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-          "source": "theguardian.com",
-          "published_at": "2026-12-27T16:20:42+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228",
+          "source": "abc.net.au",
+          "published_at": "2026-12-28T01:21:52+00:00",
           "title": {
-            "en": "How snacks are attempting a healthy makeover with a protein injection",
+            "en": "Man charged over 1970 killing of teenage girl in Colorado",
             "ms": "",
             "zh": ""
           },
@@ -841,11 +841,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T16:15:20+00:00",
+          "published_at": "2026-12-28T01:18:43+00:00",
           "title": {
-            "en": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+            "en": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake-up’ domestic flights in Australia",
             "ms": "",
             "zh": ""
           },
@@ -859,11 +859,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-          "source": "theguardian.com",
-          "published_at": "2026-12-27T16:07:39+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
+          "source": "abc.net.au",
+          "published_at": "2026-12-28T00:55:34+00:00",
           "title": {
-            "en": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+            "en": "Couple airlifted from sinking jetski after tangled rope causes damage",
             "ms": "",
             "zh": ""
           },
@@ -877,11 +877,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T16:00:55+00:00",
+          "published_at": "2026-12-28T00:39:46+00:00",
           "title": {
-            "en": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+            "en": "Trump says he will not veto bill to toughen controls on AI chip exports",
             "ms": "",
             "zh": ""
           },
@@ -895,11 +895,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.theguardian.com/news/gallery/2026/dec/27/sunsets-surfing-and-a-rocket-launch-photos-of-the-weekend",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T15:21:39+00:00",
+          "published_at": "2026-12-28T00:37:40+00:00",
           "title": {
-            "en": "Sunsets, surfing and a rocket launch: photos of the weekend",
+            "en": "NFL roundup: Chiefs spoil Purdy’s party and beat 49ers; Jets thrash Patriots after Smith’s injury",
             "ms": "",
             "zh": ""
           },
@@ -913,11 +913,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+          "url": "https://www.theguardian.com/world/2026/dec/28/jacinda-ardern-sydney-beaches-over-melbourne-new-zealand",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T14:46:18+00:00",
+          "published_at": "2026-12-28T00:25:56+00:00",
           "title": {
-            "en": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+            "en": "Jacinda Ardern chose Sydney over Melbourne because it’s closer to New Zealand and has great beaches",
             "ms": "",
             "zh": ""
           },
@@ -931,11 +931,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T14:30:26+00:00",
+          "published_at": "2026-12-27T23:59:50+00:00",
           "title": {
-            "en": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
+            "en": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
             "ms": "",
             "zh": ""
           },
@@ -949,11 +949,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
           "source": "theguardian.com",
-          "published_at": "2026-12-27T14:00:56+00:00",
+          "published_at": "2026-12-27T23:39:54+00:00",
           "title": {
-            "en": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+            "en": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
             "ms": "",
             "zh": ""
           },
@@ -967,11 +967,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.theguardian.com/media/2026/dec/28/truth-and-accountability-15-guardian-australia-stories-that-made-a-difference-in-2026",
-          "source": "theguardian.com",
-          "published_at": "2026-12-27T14:00:56+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984",
+          "source": "abc.net.au",
+          "published_at": "2026-12-27T23:37:50+00:00",
           "title": {
-            "en": "Truth and accountability: 15 Guardian Australia stories that made a difference in 2026",
+            "en": "The island that is 'the nearest thing to utopia' is at a turning point",
             "ms": "",
             "zh": ""
           },
@@ -983,7 +983,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-28T00:46:04+08:00",
+      "last_updated": "2026-12-28T09:53:42+08:00",
       "fetch_failed": false
     }
   }
