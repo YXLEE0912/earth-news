@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "slot": "night",
-  "updated_at_myt": "2026-12-30T01:39:37+08:00",
+  "slot": "morning",
+  "updated_at_myt": "2026-12-30T10:22:38+08:00",
   "areas": {
     "MY": {
       "code": "MY",
@@ -15,6 +15,96 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/30/need-to-send-more-than-rm10000-via-duitnow-you-can-split-it-into-several-transfers-say-banks/248899",
+          "source": "malaymail.com",
+          "published_at": "2026-12-30T00:40:00+00:00",
+          "title": {
+            "en": "Need to send more than RM10,000 via DuitNow? You can split it into several transfers, say banks",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/30/kota-kinabalu-landfill-fire-enters-third-week-with-worst-hit-section-only-40pc-extinguished/248898",
+          "source": "malaymail.com",
+          "published_at": "2026-12-30T00:37:00+00:00",
+          "title": {
+            "en": "Kota Kinabalu landfill fire enters third week with worst-hit section only 40pc extinguished",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/30/from-deepfakes-to-digital-identity-theft-what-malaysias-new-cybercrimes-act-covers-from-jan-1/248897",
+          "source": "malaymail.com",
+          "published_at": "2026-12-30T00:35:00+00:00",
+          "title": {
+            "en": "From deepfakes to digital identity theft: What Malaysia’s new Cybercrimes Act covers from Jan 1",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/30/malaysia-needs-a-cyber-volunteer-corps-to-fight-ai-driven-online-crime-says-consumer-group/248896",
+          "source": "malaymail.com",
+          "published_at": "2026-12-30T00:31:00+00:00",
+          "title": {
+            "en": "Malaysia needs a cyber volunteer corps to fight AI-driven online crime, says consumer group",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/30/six-ways-to-count-down-to-2027-in-klang-valley-from-merdeka-118-to-klcc/248369",
+          "source": "malaymail.com",
+          "published_at": "2026-12-29T23:00:00+00:00",
+          "title": {
+            "en": "Six ways to count down to 2027 in Klang Valley, from Merdeka 118 to KLCC",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/29/traffic-parking-flash-floods-how-putrajaya-plans-to-keep-up-as-more-malaysians-move-to-cities/248838",
           "source": "malaymail.com",
@@ -32,7 +122,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 7,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/29/wisma-putra-149-malaysians-seek-assistance-after-kashmir-snowfall-hits-flights-roads/248894",
           "source": "malaymail.com",
@@ -50,7 +140,7 @@
           "needs_translation": true
         },
         {
-          "rank": 3,
+          "rank": 8,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/29/loke-wants-flight-style-etiquette-videos-on-ecrl-trains-after-passenger-misconduct-goes-viral/248892",
           "source": "malaymail.com",
@@ -68,7 +158,7 @@
           "needs_translation": true
         },
         {
-          "rank": 4,
+          "rank": 9,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-a-boost-for-ma63-gives-borneo-leaders-stronger-role-says-mustapha/248891",
           "source": "malaymail.com",
@@ -86,7 +176,7 @@
           "needs_translation": true
         },
         {
-          "rank": 5,
+          "rank": 10,
           "category": "world",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/29/nearly-150kg-of-cannabis-found-along-terengganu-coast-since-dec-21-police-step-up-patrols/248889",
           "source": "malaymail.com",
@@ -102,99 +192,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/johor-baru-residents-urged-to-be-alert-after-crocodile-sighting-in-sungai-skudai-video/248883",
-          "source": "malaymail.com",
-          "published_at": "2026-12-29T09:55:00+00:00",
-          "title": {
-            "en": "Johor Baru residents urged to be alert after crocodile sighting in Sungai Skudai (VIDEO)",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/man-63-found-dead-after-falling-into-river-while-heading-to-farm-in-kelantan/248875",
-          "source": "malaymail.com",
-          "published_at": "2026-12-29T08:37:00+00:00",
-          "title": {
-            "en": "Man, 63, found dead after falling into river while heading to farm in Kelantan",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873",
-          "source": "malaymail.com",
-          "published_at": "2026-12-29T08:23:00+00:00",
-          "title": {
-            "en": "MediAsas rollout to introduce new billing model aimed at curbing medical cost inflation",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/ecrl-cherating-station-resumes-operations-following-flooding/248872",
-          "source": "malaymail.com",
-          "published_at": "2026-12-29T08:19:00+00:00",
-          "title": {
-            "en": "ECRL Cherating Station resumes operations following flooding",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/umno-youth-chief-dr-akmal-claims-cabinet-reshuffle-goes-against-kings-status-quo-decree/248867",
-          "source": "malaymail.com",
-          "published_at": "2026-12-29T08:02:00+00:00",
-          "title": {
-            "en": "Umno Youth chief Dr Akmal claims Cabinet reshuffle goes against King’s ‘status quo’ decree",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-30T01:39:37+08:00",
+      "last_updated": "2026-12-30T10:22:38+08:00",
       "fetch_failed": false
     },
     "SG": {
@@ -207,7 +207,7 @@
       "lat": 1.3521,
       "lng": 103.8198,
       "top_10": [],
-      "last_updated": "2026-12-30T01:39:37+08:00",
+      "last_updated": "2026-12-30T10:22:38+08:00",
       "fetch_failed": true
     },
     "JP": {
@@ -223,11 +223,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2026/12/29/japan-salmon-dream-cash-crunch/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/hometown-resident-program-revitalization/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T11:26:00+00:00",
+          "published_at": "2026-12-30T02:09:00+00:00",
           "title": {
-            "en": "Japan’s land-based salmon farming dream challenged by a cash crunch",
+            "en": "Japan aims to help revitalize regions via new hometown resident program",
             "ms": "",
             "zh": ""
           },
@@ -241,11 +241,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/",
+          "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T11:11:00+00:00",
+          "published_at": "2026-12-30T01:49:00+00:00",
           "title": {
-            "en": "Experts warn against kids’ excessive smartphone use during winter break",
+            "en": "Even as policy challenges mount, the Fed is retreating from transparency",
             "ms": "",
             "zh": ""
           },
@@ -259,27 +259,9 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T11:08:00+00:00",
-          "title": {
-            "en": "Strategists downplay yen intervention risk despite weakness",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/",
-          "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T09:37:00+00:00",
+          "published_at": "2026-12-30T01:41:00+00:00",
           "title": {
             "en": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
             "ms": "",
@@ -293,13 +275,31 @@
           "needs_translation": true
         },
         {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+          "source": "japantimes.co.jp",
+          "published_at": "2026-12-30T01:38:00+00:00",
+          "title": {
+            "en": "Bangladesh lashes out at India over ex-leader’s return bid",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
           "rank": 5,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/culture/2026/12/29/film/vivant-avengers-doomsday-blockbuster-cinema/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T09:30:00+00:00",
+          "published_at": "2026-12-30T01:29:00+00:00",
           "title": {
-            "en": "Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common",
+            "en": "Ukraine’s drone chief is getting worried about AI use in warfare",
             "ms": "",
             "zh": ""
           },
@@ -313,11 +313,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T08:33:00+00:00",
+          "published_at": "2026-12-30T01:20:00+00:00",
           "title": {
-            "en": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+            "en": "Mongolia enthrones boy as Buddhist leader, risking China ire",
             "ms": "",
             "zh": ""
           },
@@ -331,11 +331,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/japan-digital-agency-hacked/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/us-criticism-cuba-un-trump/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T08:31:00+00:00",
+          "published_at": "2026-12-30T00:59:00+00:00",
           "title": {
-            "en": "Digital Agency confirms possible data leak of public officials’ personal info",
+            "en": "U.S. faces broad criticism over Cuba at U.N., leaving Trump isolated",
             "ms": "",
             "zh": ""
           },
@@ -349,11 +349,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T08:20:00+00:00",
+          "published_at": "2026-12-30T00:50:00+00:00",
           "title": {
-            "en": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+            "en": "Poland warns of Russian attempts to divide NATO over airspace incursions",
             "ms": "",
             "zh": ""
           },
@@ -367,11 +367,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T08:17:00+00:00",
+          "published_at": "2026-12-30T00:47:00+00:00",
           "title": {
-            "en": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally",
+            "en": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
             "ms": "",
             "zh": ""
           },
@@ -385,11 +385,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/crime-legal/sister-setagaya-murder-grief/",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/",
           "source": "japantimes.co.jp",
-          "published_at": "2026-12-29T08:10:00+00:00",
+          "published_at": "2026-12-30T00:35:00+00:00",
           "title": {
-            "en": "Sister of victim in Setagaya family murder case speaks of grief 26 years on",
+            "en": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
             "ms": "",
             "zh": ""
           },
@@ -401,7 +401,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-30T01:39:37+08:00",
+      "last_updated": "2026-12-30T10:22:38+08:00",
       "fetch_failed": false
     },
     "GB": {
@@ -417,11 +417,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c6j44nxg4gd8o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
-          "published_at": "2026-12-29T17:35:16+00:00",
+          "published_at": "2026-12-30T01:20:21+00:00",
           "title": {
-            "en": "Man dies in west Belfast house fire",
+            "en": "Newly released government files show concerns over George Best's funeral funding",
             "ms": "",
             "zh": ""
           },
@@ -434,6 +434,150 @@
         },
         {
           "rank": 2,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-30T00:28:54+00:00",
+          "title": {
+            "en": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-29T23:45:50+00:00",
+          "title": {
+            "en": "Cross ends Greaves' dream run as Littler marches on",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rvxr6969o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-29T22:49:40+00:00",
+          "title": {
+            "en": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-29T22:12:18+00:00",
+          "title": {
+            "en": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://news.sky.com/story/first-woman-to-reach-fourth-round-of-world-darts-championship-knocked-out-13628488",
+          "source": "news.sky.com",
+          "published_at": "2026-12-29T21:48:00+00:00",
+          "title": {
+            "en": "First woman to reach fourth round of World Darts Championship knocked out",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/crx277q3d048o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-29T21:39:00+00:00",
+          "title": {
+            "en": "Cyber attacks are a question of 'when, not if', expert warns",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cr2kkgql1k2do?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-29T17:03:23+00:00",
+          "title": {
+            "en": "Billionaire's staff cottages plans branded 'feudal'",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cv8ee76r02g9o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2026-12-29T16:19:05+00:00",
+          "title": {
+            "en": "Mum killed at Christmas was kind friend, say family",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 10,
           "category": "world",
           "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
@@ -449,153 +593,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 3,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cmqlldq25kn4o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T16:18:10+00:00",
-          "title": {
-            "en": "Mayfair club closed over drugs and spiking fears",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T16:09:29+00:00",
-          "title": {
-            "en": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T16:06:35+00:00",
-          "title": {
-            "en": "Tribute to dad stabbed outside home on Christmas Day",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T15:51:58+00:00",
-          "title": {
-            "en": "UK 'can't support' US strikes on Cuba, says Burnham",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://news.sky.com/story/woman-allegedly-murdered-on-christmas-day-named-as-family-pays-tribute-13628365",
-          "source": "news.sky.com",
-          "published_at": "2026-12-29T15:21:00+00:00",
-          "title": {
-            "en": "Woman allegedly murdered on Christmas Day named - as family pays tribute",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T15:14:44+00:00",
-          "title": {
-            "en": "Co-op ram-raid gang sentenced for shop attacks",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cmvgg1pxe84no?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T14:37:26+00:00",
-          "title": {
-            "en": "Extra blankets for patients as hospital heating fails on Christmas Day",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/creddlygvpvxo?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2026-12-29T14:04:39+00:00",
-          "title": {
-            "en": "Firefighters tackle blaze at derelict hotel",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-30T01:39:37+08:00",
+      "last_updated": "2026-12-30T10:22:38+08:00",
       "fetch_failed": false
     },
     "US": {
@@ -610,6 +610,150 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+          "source": "npr.org",
+          "published_at": "2026-12-29T22:11:00+00:00",
+          "title": {
+            "en": "UN Condemns U.S. Strikes while Miami cheers",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+          "source": "npr.org",
+          "published_at": "2026-12-29T22:08:49+00:00",
+          "title": {
+            "en": "Report says New Jersey organ transplant organization's practices put patients at risk",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+          "source": "npr.org",
+          "published_at": "2026-12-29T21:46:38+00:00",
+          "title": {
+            "en": "Texas Landowners push back against the Trump administration's border wall plans",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+          "source": "npr.org",
+          "published_at": "2026-12-29T21:46:35+00:00",
+          "title": {
+            "en": "The last working day for Link, the hospital dog",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+          "source": "npr.org",
+          "published_at": "2026-12-29T21:41:24+00:00",
+          "title": {
+            "en": "Life goes on in Havana the day after",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+          "source": "npr.org",
+          "published_at": "2026-12-29T20:40:14+00:00",
+          "title": {
+            "en": "Spacewalk to replace faulty pump on ISS successful",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+          "source": "npr.org",
+          "published_at": "2026-12-29T20:01:21+00:00",
+          "title": {
+            "en": "8,000-year-old cave art under threat from mining boom in Turkey",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
+          "category": "world",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "source": "npr.org",
+          "published_at": "2026-12-29T17:36:55+00:00",
+          "title": {
+            "en": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 9,
           "category": "world",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
           "source": "npr.org",
@@ -627,7 +771,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 10,
           "category": "world",
           "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
           "source": "npr.org",
@@ -643,153 +787,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 3,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-          "source": "npr.org",
-          "published_at": "2026-12-29T11:20:54+00:00",
-          "title": {
-            "en": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-          "source": "npr.org",
-          "published_at": "2026-12-29T10:00:00+00:00",
-          "title": {
-            "en": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-          "source": "npr.org",
-          "published_at": "2026-12-29T10:00:00+00:00",
-          "title": {
-            "en": "In Memoriam 2026: The Musicians We Lost",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-          "source": "npr.org",
-          "published_at": "2026-12-29T10:00:00+00:00",
-          "title": {
-            "en": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-          "source": "npr.org",
-          "published_at": "2026-12-29T10:00:00+00:00",
-          "title": {
-            "en": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-          "source": "npr.org",
-          "published_at": "2026-12-29T10:00:00+00:00",
-          "title": {
-            "en": "What the first Muslim U.S. senator will mean to these American Muslims",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-          "source": "npr.org",
-          "published_at": "2026-12-29T09:44:54+00:00",
-          "title": {
-            "en": "Morning news brief",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-          "source": "npr.org",
-          "published_at": "2026-12-29T09:44:50+00:00",
-          "title": {
-            "en": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-30T01:39:37+08:00",
+      "last_updated": "2026-12-30T10:22:38+08:00",
       "fetch_failed": false
     },
     "AU": {
@@ -805,11 +805,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
           "source": "theguardian.com",
-          "published_at": "2026-12-29T17:22:00+00:00",
+          "published_at": "2026-12-30T02:16:11+00:00",
           "title": {
-            "en": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+            "en": "Australia v New Zealand: third men’s Test, day five – live",
             "ms": "",
             "zh": ""
           },
@@ -823,11 +823,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
-          "source": "theguardian.com",
-          "published_at": "2026-12-29T17:15:56+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840",
+          "source": "abc.net.au",
+          "published_at": "2026-12-30T01:59:46+00:00",
           "title": {
-            "en": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
+            "en": "Family rescued after kayaks capsize in rough waters",
             "ms": "",
             "zh": ""
           },
@@ -841,11 +841,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
-          "source": "theguardian.com",
-          "published_at": "2026-12-29T17:05:24+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
+          "source": "abc.net.au",
+          "published_at": "2026-12-30T01:51:16+00:00",
           "title": {
-            "en": "Elizabeth Holmes’s lawyers head back to court in bid to overturn her fraud conviction",
+            "en": "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
             "ms": "",
             "zh": ""
           },
@@ -859,11 +859,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
           "source": "theguardian.com",
-          "published_at": "2026-12-29T16:59:41+00:00",
+          "published_at": "2026-12-30T01:13:22+00:00",
           "title": {
-            "en": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+            "en": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
             "ms": "",
             "zh": ""
           },
@@ -877,11 +877,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-          "source": "theguardian.com",
-          "published_at": "2026-12-29T16:53:44+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-30/bronc-rider-goes-to-us-showdown/107535230",
+          "source": "abc.net.au",
+          "published_at": "2026-12-30T01:02:41+00:00",
           "title": {
-            "en": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+            "en": "Australian champion heading to US bronc bucking bonanza",
             "ms": "",
             "zh": ""
           },
@@ -895,11 +895,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
           "source": "theguardian.com",
-          "published_at": "2026-12-29T16:12:23+00:00",
+          "published_at": "2026-12-30T00:59:01+00:00",
           "title": {
-            "en": "Google says hackers stole code linked to Gemini AI models over Christmas",
+            "en": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
             "ms": "",
             "zh": ""
           },
@@ -913,11 +913,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+          "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
           "source": "theguardian.com",
-          "published_at": "2026-12-29T16:00:04+00:00",
+          "published_at": "2026-12-30T00:05:50+00:00",
           "title": {
-            "en": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+            "en": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
             "ms": "",
             "zh": ""
           },
@@ -931,11 +931,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/30/modern-tech-old-toyota-station-wagon-time-machine",
           "source": "theguardian.com",
-          "published_at": "2026-12-29T16:00:04+00:00",
+          "published_at": "2026-12-30T00:00:06+00:00",
           "title": {
-            "en": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+            "en": "Wind-up windows, a CD player and a broken door: my 25-year-old station wagon brings joy from another era | Emma Wilkins",
             "ms": "",
             "zh": ""
           },
@@ -949,11 +949,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
-          "source": "theguardian.com",
-          "published_at": "2026-12-29T15:24:59+00:00",
+          "url": "https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702",
+          "source": "abc.net.au",
+          "published_at": "2026-12-29T23:47:16+00:00",
           "title": {
-            "en": "Vatican publishes photos of new papal puppy Max",
+            "en": "Hawks players gather at club HQ following death of Jarman Impey",
             "ms": "",
             "zh": ""
           },
@@ -967,11 +967,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/30/myki-loophole-allows-thousands-of-victorians-to-lock-in-half-price-travel-for-2027",
           "source": "theguardian.com",
-          "published_at": "2026-12-29T15:00:02+00:00",
+          "published_at": "2026-12-29T23:41:38+00:00",
           "title": {
-            "en": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+            "en": "Myki loophole allows thousands of Victorians to lock in half-price travel for 2027",
             "ms": "",
             "zh": ""
           },
@@ -983,7 +983,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2026-12-30T01:39:37+08:00",
+      "last_updated": "2026-12-30T10:22:38+08:00",
       "fetch_failed": false
     }
   }
