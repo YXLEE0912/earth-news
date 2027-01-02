@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
-  "slot": "night",
-  "updated_at_myt": "2027-01-02T01:53:15+08:00",
+  "slot": "morning",
+  "updated_at_myt": "2027-01-02T10:23:02+08:00",
   "areas": {
     "MY": {
       "code": "MY",
@@ -16,11 +16,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/sabah-tourism-board-to-hold-talks-with-airlines-on-restoring-suspended-direct-flights-chairman-says/249251",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T12:02:00+00:00",
+          "published_at": "2027-01-02T02:15:00+00:00",
           "title": {
-            "en": "Melaka police check UTeM hostel over drug claims, three students test negative",
+            "en": "Sabah Tourism Board to hold talks with airlines on restoring suspended direct flights, chairman says",
             "ms": "",
             "zh": ""
           },
@@ -34,11 +34,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/man-believed-to-have-fallen-into-lake-near-putrajayas-masjid-besi-found-dead/249212",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/firefighters-battle-for-over-three-hours-to-extinguish-blaze-at-penang-plastic-recycling-factory/249243",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T11:43:00+00:00",
+          "published_at": "2027-01-02T01:43:00+00:00",
           "title": {
-            "en": "Man believed to have fallen into lake near Putrajaya’s Masjid Besi found dead",
+            "en": "Firefighters battle for over three hours to extinguish blaze at Penang plastic recycling factory",
             "ms": "",
             "zh": ""
           },
@@ -52,11 +52,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/sabah-to-seek-return-of-suspended-direct-flights-as-visit-sabah-year-2027-begins-says-stb-chief/249211",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/heading-back-to-kl-expect-heavier-highway-traffic-tomorrow-ahead-of-school-reopening-says-llm/249238",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T11:32:00+00:00",
+          "published_at": "2027-01-02T01:30:00+00:00",
           "title": {
-            "en": "Sabah to seek return of suspended direct flights as Visit Sabah Year 2027 begins, says STB chief",
+            "en": "Heading back to KL? Expect heavier highway traffic tomorrow ahead of school reopening, says LLM",
             "ms": "",
             "zh": ""
           },
@@ -70,11 +70,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/musa-aman-leads-tributes-as-sam-mannan-forester-who-put-sabah-on-world-map-for-sustainable-forest-management-dies-at-69/249210",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-examinations-board-director-says/249236",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T11:22:00+00:00",
+          "published_at": "2027-01-02T01:25:00+00:00",
           "title": {
-            "en": "Musa Aman leads tributes as Sam Mannan, forester who put Sabah on world map for sustainable forest management, dies at 69",
+            "en": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Examinations Board director says",
             "ms": "",
             "zh": ""
           },
@@ -88,11 +88,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/we-thought-he-had-stopped-for-dinner-johor-military-officer-killed-with-two-sons-had-shared-live-location-on-whatsapp-family-says/249206",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/two-men-found-dead-in-separate-incidents-in-ipoh-and-putrajaya-another-still-missing/249227",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T10:29:00+00:00",
+          "published_at": "2027-01-02T00:25:00+00:00",
           "title": {
-            "en": "‘We thought he had stopped for dinner’: Johor military officer killed with two sons had shared live location on WhatsApp, family says",
+            "en": "Two men found dead in separate incidents in Ipoh and Putrajaya, another still missing",
             "ms": "",
             "zh": ""
           },
@@ -106,11 +106,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/woman-21-dies-after-suspected-heart-attack-on-challenger-ride-at-penang-fair-on-new-years-eve/249225",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T10:15:00+00:00",
+          "published_at": "2027-01-02T00:15:00+00:00",
           "title": {
-            "en": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets",
+            "en": "Woman, 21, dies after suspected heart attack on ‘Challenger’ ride at Penang fair on New Year’s Eve",
             "ms": "",
             "zh": ""
           },
@@ -124,11 +124,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-begins-under-16-age-checks-on-facebook-instagram-tiktok-and-youtube-existing-accounts-by-march-31/249204",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/small-state-big-plans-perlis-lines-up-62-tourism-events-to-woo-visitors-in-2027/249224",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T09:59:00+00:00",
+          "published_at": "2027-01-02T00:15:00+00:00",
           "title": {
-            "en": "Malaysia begins under-16 age checks on Facebook, Instagram, TikTok and YouTube; existing accounts by March 31",
+            "en": "Small state, big plans — Perlis lines up 62 tourism events to woo visitors in 2027",
             "ms": "",
             "zh": ""
           },
@@ -142,11 +142,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/perak-flood-situation-fully-recovered-pahang-sees-18-still-at-relief-centre/249203",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/police-suspect-brake-problems-in-genting-highlands-tour-bus-crash-that-killed-indonesian-woman-injured-24/249221",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T09:45:00+00:00",
+          "published_at": "2027-01-02T00:14:00+00:00",
           "title": {
-            "en": "Perak flood situation fully recovered, Pahang sees 18 still at relief centre",
+            "en": "Police suspect brake problems in Genting Highlands tour bus crash that killed Indonesian woman, injured 24",
             "ms": "",
             "zh": ""
           },
@@ -160,11 +160,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-to-intensify-anti-scam-drive-as-losses-reach-rm173b/249198",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/more-rain-ahead-metmalaysia-issues-severe-warning-for-parts-of-sarawak-alerts-for-johor-and-pahang/249223",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T08:56:00+00:00",
+          "published_at": "2027-01-02T00:14:00+00:00",
           "title": {
-            "en": "Malaysia to intensify anti-scam drive as losses reach RM1.73b",
+            "en": "More rain ahead — MetMalaysia issues severe warning for parts of Sarawak, alerts for Johor and Pahang",
             "ms": "",
             "zh": ""
           },
@@ -178,11 +178,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.malaymail.com/news/malaysia/2027/01/01/using-military-planes-to-smuggle-drugs-two-rmaf-officers-remanded-by-macc/249195",
+          "url": "https://www.malaymail.com/news/malaysia/2027/01/02/next-stop-kelantan-state-lines-up-49-tourism-programmes-to-woo-ecrl-travellers-in-2027/249222",
           "source": "malaymail.com",
-          "published_at": "2027-01-01T08:24:00+00:00",
+          "published_at": "2027-01-02T00:14:00+00:00",
           "title": {
-            "en": "Using military planes to smuggle drugs? Two RMAF officers remanded by MACC",
+            "en": "Next stop, Kelantan! State lines up 49 tourism programmes to woo ECRL travellers in 2027",
             "ms": "",
             "zh": ""
           },
@@ -194,7 +194,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2027-01-02T01:53:15+08:00",
+      "last_updated": "2027-01-02T10:23:02+08:00",
       "fetch_failed": false
     },
     "SG": {
@@ -207,7 +207,7 @@
       "lat": 1.3521,
       "lng": 103.8198,
       "top_10": [],
-      "last_updated": "2027-01-02T01:53:15+08:00",
+      "last_updated": "2027-01-02T10:23:02+08:00",
       "fetch_failed": true
     },
     "JP": {
@@ -222,6 +222,132 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-02T01:40:00+00:00",
+          "title": {
+            "en": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-02T00:14:00+00:00",
+          "title": {
+            "en": "NISA program for children to promote early asset building",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-01T23:55:00+00:00",
+          "title": {
+            "en": "South Korean voting systems exporter probed over election woes",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2027/01/02/world/politics/trump-cuba-fascination-golf-resort/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-01T23:54:00+00:00",
+          "title": {
+            "en": "Trump’s Cuba fascination began with golf resort dreams, not politics",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-01T23:53:00+00:00",
+          "title": {
+            "en": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-01T23:04:00+00:00",
+          "title": {
+            "en": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/",
+          "source": "japantimes.co.jp",
+          "published_at": "2027-01-01T23:00:00+00:00",
+          "title": {
+            "en": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
           "category": "world",
           "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
           "source": "japantimes.co.jp",
@@ -239,7 +365,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 9,
           "category": "world",
           "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
           "source": "japantimes.co.jp",
@@ -257,7 +383,7 @@
           "needs_translation": true
         },
         {
-          "rank": 3,
+          "rank": 10,
           "category": "world",
           "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
           "source": "japantimes.co.jp",
@@ -273,135 +399,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T03:22:00+00:00",
-          "title": {
-            "en": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T03:22:00+00:00",
-          "title": {
-            "en": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T03:01:00+00:00",
-          "title": {
-            "en": "Vance silent on Cuba as Trump interventions loom over 2028 bid",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T02:10:00+00:00",
-          "title": {
-            "en": "The U.S. economy enters 2027 on solid footing but with new risks",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/japan-biz-leaders-new-year/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T02:00:00+00:00",
-          "title": {
-            "en": "Japan biz leaders lay out visions and hopes for New Year",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T01:01:00+00:00",
-          "title": {
-            "en": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
-          "source": "japantimes.co.jp",
-          "published_at": "2027-01-01T01:00:00+00:00",
-          "title": {
-            "en": "The world’s richest got richer for a fourth straight year in 2026",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2027-01-02T01:53:15+08:00",
+      "last_updated": "2027-01-02T10:23:02+08:00",
       "fetch_failed": false
     },
     "GB": {
@@ -416,6 +416,132 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2027-01-02T01:12:28+00:00",
+          "title": {
+            "en": "I kept my new year's resolution all year - here's how I did it",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2027-01-02T00:36:58+00:00",
+          "title": {
+            "en": "Storm Eric brings snow and ice for parts of the UK",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2027-01-01T23:42:46+00:00",
+          "title": {
+            "en": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 4,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2027-01-01T23:21:41+00:00",
+          "title": {
+            "en": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 5,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2027-01-01T21:48:58+00:00",
+          "title": {
+            "en": "Five-year-old boy dies in parents' arms after developing sepsis",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 6,
+          "category": "world",
+          "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+          "source": "bbc.co.uk",
+          "published_at": "2027-01-01T19:33:30+00:00",
+          "title": {
+            "en": "Nigel Farage marries long-term partner Laure Ferrari",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 7,
+          "category": "world",
+          "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196",
+          "source": "news.sky.com",
+          "published_at": "2027-01-01T18:07:00+00:00",
+          "title": {
+            "en": "Murder investigation after man dies in Leeds",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 8,
           "category": "world",
           "url": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
@@ -433,7 +559,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 9,
           "category": "world",
           "url": "https://www.bbc.co.uk/news/videos/ck200x300lj1o?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
@@ -451,7 +577,7 @@
           "needs_translation": true
         },
         {
-          "rank": 3,
+          "rank": 10,
           "category": "world",
           "url": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
           "source": "bbc.co.uk",
@@ -467,135 +593,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 4,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2027-01-01T15:23:04+00:00",
-          "title": {
-            "en": "New Year's Day parade brings colour to London",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 5,
-          "category": "world",
-          "url": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079",
-          "source": "news.sky.com",
-          "published_at": "2027-01-01T12:59:00+00:00",
-          "title": {
-            "en": "Teenager in court charged with murder of boy, 17, found stabbed",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 6,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2027-01-01T12:40:49+00:00",
-          "title": {
-            "en": "Stop young people being 'left behind', archbishop says in new year speech",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 7,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2027-01-01T12:26:53+00:00",
-          "title": {
-            "en": "Teen dies after car carrying seven people crashes",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 8,
-          "category": "world",
-          "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070",
-          "source": "news.sky.com",
-          "published_at": "2027-01-01T11:47:00+00:00",
-          "title": {
-            "en": "Number of migrants arriving in UK after crossing Channel lowest in six years",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-          "source": "bbc.co.uk",
-          "published_at": "2027-01-01T10:43:50+00:00",
-          "title": {
-            "en": "Energy bills rise for millions as price cap jumps by 26%",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057",
-          "source": "news.sky.com",
-          "published_at": "2027-01-01T10:11:00+00:00",
-          "title": {
-            "en": "Lee Rigby killer in court over alleged attack on prison officer",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2027-01-02T01:53:15+08:00",
+      "last_updated": "2027-01-02T10:23:02+08:00",
       "fetch_failed": false
     },
     "US": {
@@ -610,6 +610,42 @@
       "top_10": [
         {
           "rank": 1,
+          "category": "world",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+          "source": "npr.org",
+          "published_at": "2027-01-02T01:13:46+00:00",
+          "title": {
+            "en": "Rose Bowl Game postponed as severe weather pummels Southern California",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 2,
+          "category": "world",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "source": "npr.org",
+          "published_at": "2027-01-01T23:48:46+00:00",
+          "title": {
+            "en": "The U.S. and Israel have launched new strikes against Iran",
+            "ms": "",
+            "zh": ""
+          },
+          "summary": {
+            "en": "",
+            "ms": "",
+            "zh": ""
+          },
+          "needs_translation": true
+        },
+        {
+          "rank": 3,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
           "source": "npr.org",
@@ -627,7 +663,7 @@
           "needs_translation": true
         },
         {
-          "rank": 2,
+          "rank": 4,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
           "source": "npr.org",
@@ -645,7 +681,7 @@
           "needs_translation": true
         },
         {
-          "rank": 3,
+          "rank": 5,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
           "source": "npr.org",
@@ -663,7 +699,7 @@
           "needs_translation": true
         },
         {
-          "rank": 4,
+          "rank": 6,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
           "source": "npr.org",
@@ -681,7 +717,7 @@
           "needs_translation": true
         },
         {
-          "rank": 5,
+          "rank": 7,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
           "source": "npr.org",
@@ -699,7 +735,7 @@
           "needs_translation": true
         },
         {
-          "rank": 6,
+          "rank": 8,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
           "source": "npr.org",
@@ -717,7 +753,7 @@
           "needs_translation": true
         },
         {
-          "rank": 7,
+          "rank": 9,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
           "source": "npr.org",
@@ -735,7 +771,7 @@
           "needs_translation": true
         },
         {
-          "rank": 8,
+          "rank": 10,
           "category": "world",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
           "source": "npr.org",
@@ -751,45 +787,9 @@
             "zh": ""
           },
           "needs_translation": true
-        },
-        {
-          "rank": 9,
-          "category": "world",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-          "source": "npr.org",
-          "published_at": "2027-01-01T05:00:00+00:00",
-          "title": {
-            "en": "The year ahead: What the world can expect in 2027",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
-        },
-        {
-          "rank": 10,
-          "category": "world",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-          "source": "npr.org",
-          "published_at": "2026-12-31T23:16:36+00:00",
-          "title": {
-            "en": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
-            "ms": "",
-            "zh": ""
-          },
-          "summary": {
-            "en": "",
-            "ms": "",
-            "zh": ""
-          },
-          "needs_translation": true
         }
       ],
-      "last_updated": "2027-01-02T01:53:15+08:00",
+      "last_updated": "2027-01-02T10:23:02+08:00",
       "fetch_failed": false
     },
     "AU": {
@@ -805,11 +805,11 @@
         {
           "rank": 1,
           "category": "world",
-          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
           "source": "theguardian.com",
-          "published_at": "2027-01-01T17:45:08+00:00",
+          "published_at": "2027-01-02T02:10:09+00:00",
           "title": {
-            "en": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+            "en": "Middle East crisis live: Trump says US conducted major strikes on Iran",
             "ms": "",
             "zh": ""
           },
@@ -823,11 +823,11 @@
         {
           "rank": 2,
           "category": "world",
-          "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-          "source": "theguardian.com",
-          "published_at": "2027-01-01T16:54:55+00:00",
+          "url": "https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366",
+          "source": "abc.net.au",
+          "published_at": "2027-01-02T02:01:38+00:00",
           "title": {
-            "en": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+            "en": "When was the last time someone filled up your car for you?",
             "ms": "",
             "zh": ""
           },
@@ -841,11 +841,11 @@
         {
           "rank": 3,
           "category": "world",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/los-angeles-democratic-socialists-of-america",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
           "source": "theguardian.com",
-          "published_at": "2027-01-01T16:00:23+00:00",
+          "published_at": "2027-01-02T01:52:09+00:00",
           "title": {
-            "en": "How the Democratic Socialists of America built a political powerhouse in Los Angeles",
+            "en": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
             "ms": "",
             "zh": ""
           },
@@ -859,11 +859,11 @@
         {
           "rank": 4,
           "category": "world",
-          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-          "source": "theguardian.com",
-          "published_at": "2027-01-01T15:57:13+00:00",
+          "url": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+          "source": "abc.net.au",
+          "published_at": "2027-01-02T00:27:18+00:00",
           "title": {
-            "en": "PDC world darts quarter-finals: Smith surges past Anderson and joins Joyce in last four – live",
+            "en": "Police at scene of incident in Adelaide's north-east",
             "ms": "",
             "zh": ""
           },
@@ -877,11 +877,11 @@
         {
           "rank": 5,
           "category": "world",
-          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
           "source": "theguardian.com",
-          "published_at": "2027-01-01T15:56:35+00:00",
+          "published_at": "2027-01-02T00:17:54+00:00",
           "title": {
-            "en": "Israeli strikes in Gaza kill at least 18 Palestinians",
+            "en": "JetBlue plane slides partially off Florida runway after nose gear failure",
             "ms": "",
             "zh": ""
           },
@@ -895,11 +895,11 @@
         {
           "rank": 6,
           "category": "world",
-          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-          "source": "theguardian.com",
-          "published_at": "2027-01-01T15:49:49+00:00",
+          "url": "https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252",
+          "source": "abc.net.au",
+          "published_at": "2027-01-02T00:17:33+00:00",
           "title": {
-            "en": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+            "en": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
             "ms": "",
             "zh": ""
           },
@@ -913,11 +913,11 @@
         {
           "rank": 7,
           "category": "world",
-          "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
-          "source": "abc.net.au",
-          "published_at": "2027-01-01T15:48:22+00:00",
+          "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends",
+          "source": "theguardian.com",
+          "published_at": "2027-01-02T00:12:06+00:00",
           "title": {
-            "en": "Taiwan urges peace as Xi pushes reunification in New Year address",
+            "en": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
             "ms": "",
             "zh": ""
           },
@@ -931,11 +931,11 @@
         {
           "rank": 8,
           "category": "world",
-          "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
+          "url": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
           "source": "theguardian.com",
-          "published_at": "2027-01-01T15:00:23+00:00",
+          "published_at": "2027-01-02T00:10:33+00:00",
           "title": {
-            "en": "What’s behind the rise of the ROM (ripped older man)?",
+            "en": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
             "ms": "",
             "zh": ""
           },
@@ -949,11 +949,11 @@
         {
           "rank": 9,
           "category": "world",
-          "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-          "source": "theguardian.com",
-          "published_at": "2027-01-01T15:00:23+00:00",
+          "url": "https://www.abc.net.au/news/2027-01-02/december-weather-western-australia-picture-wrap/107543902",
+          "source": "abc.net.au",
+          "published_at": "2027-01-02T00:03:42+00:00",
           "title": {
-            "en": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+            "en": "Summer showcases the extremes of life in Western Australia",
             "ms": "",
             "zh": ""
           },
@@ -967,11 +967,11 @@
         {
           "rank": 10,
           "category": "world",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
           "source": "theguardian.com",
-          "published_at": "2027-01-01T15:00:22+00:00",
+          "published_at": "2027-01-01T23:36:54+00:00",
           "title": {
-            "en": "Inside the lobbying war over the US AI laws",
+            "en": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
             "ms": "",
             "zh": ""
           },
@@ -983,7 +983,7 @@
           "needs_translation": true
         }
       ],
-      "last_updated": "2027-01-02T01:53:15+08:00",
+      "last_updated": "2027-01-02T10:23:02+08:00",
       "fetch_failed": false
     }
   }
